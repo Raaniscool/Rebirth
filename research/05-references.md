@@ -280,3 +280,59 @@ Why it matters: gives the official method for obtaining selected ebook files and
 **[R57]** Project Gutenberg. "The Project Gutenberg License."  
 https://www.gutenberg.org/policy/license.html  
 Why it matters: explains the distinction between works unrestricted under US copyright law and works distributed with permission, and the conditions associated with the Project Gutenberg trademark. Each selected ebook still needs its own rights and license check.
+
+
+## Research session 03 — architecture audit and corpus investigation
+
+**[R58]** Gershenson, C., Trianni, V., Werfel, J., & Sayama, H. (2020). "Self-organization and artificial life." *Artificial Life*, 26(3), 391–408.  
+https://doi.org/10.1162/artl_a_00324  
+Why it matters: reviews self-organization across computational, robotic, and biological artificial-life research, and warns that the term is often stretched or misinterpreted. Useful for defining what Self-Organizing AI must demonstrate.
+
+**[R59]** McGregor, S., Vasas, V., Husbands, P., & Fernando, C. (2012). "Evolution of Associative Learning in Chemical Networks." *PLoS Computational Biology*, 8(11), e1002739.  
+https://doi.org/10.1371/journal.pcbi.1002739  
+Why it matters: evolves chemical networks in simulation that perform associative-learning tasks and studies how internal chemical state can act as memory traces. The networks were evolved with an explicit fitness function, which is an important distinction between the outer evolutionary search and local network dynamics.
+
+**[R60]** Qin, H., Xiang, Y., Zhang, H., Han, Y., Wang, Y., Tao, X., & Liu, Y. (2025). "A survey on Quality-Diversity optimization: Approaches, applications, and challenges." *Swarm and Evolutionary Computation*.  
+https://doi.org/10.1016/j.swevo.2025.102240  
+Why it matters: surveys quality-diversity algorithms, behavior-space coverage, containers, selection, mutation, and open challenges. Relevant to preserving diverse candidate architectures during Architecture Discovery.
+
+**[R61]** Abate, A., David, C., Kesseli, P., Kroening, D., & Polgreen, E. (2018). "Counterexample Guided Inductive Synthesis Modulo Theories." In *Computer Aided Verification*, pp. 270–288.  
+https://doi.org/10.1007/978-3-319-96145-3_15  
+Why it matters: combines candidate program induction with theory solving and counterexamples to explore synthesis spaces more effectively. Relevant to Structural Learning's mechanism proposal and revision loop.
+
+**[R62]** Muralidaran, V., Spasić, I., & Knight, D. (2021). "A systematic review of unsupervised approaches to grammar induction." *Natural Language Engineering*, 27(6), 647–689.  
+https://doi.org/10.1017/S1351324920000327  
+Why it matters: reviews 43 studies of unsupervised grammar induction and identifies differences between computational grammar-learning assumptions and usage-based, incremental accounts of language acquisition.
+
+**[R63]** Pate, J. K. & Johnson, M. (2016). "Grammar induction from (lots of) words alone." In *Proceedings of COLING 2016*, pp. 23–32.  
+https://aclanthology.org/C16-1003/  
+Why it matters: investigates grammar induction from unannotated words and reports streaming or mini-batch PCFG inference that learns from millions of words. Useful evidence that grammar acquisition from raw text is a distinct research problem with concrete algorithmic approaches.
+
+**[R64]** Mosolova, A., Candito, M., & Ramisch, C. (2025). "In the LLM era, Word Sense Induction remains unsolved." *Findings of the Association for Computational Linguistics: ACL 2025*, pp. 17161–17178.  
+https://doi.org/10.18653/v1/2025.findings-acl.882  
+Why it matters: studies evaluation issues in word-sense induction and reports that the unsupervised methods tested did not outperform a one-cluster-per-lemma heuristic on the proposed evaluation. Important warning against assuming context-sensitive sense discovery is easy.
+
+**[R65]** Bender, E. M. & Friedman, B. (2018). "Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science." *Transactions of the Association for Computational Linguistics*, 6, 587–604.  
+https://doi.org/10.1162/tacl_a_00041  
+Why it matters: proposes structured documentation of language datasets, including source, curation rationale, language variety, and context, to improve transparency and the interpretation of generalization claims.
+
+**[R66]** Burnard, L. (ed.). (2021). "English Novel Corpus (ELTeC-eng), version 1.0.1." European Literary Text Collection.  
+https://github.com/COST-ELTeC/ELTeC-eng  
+DOI: https://doi.org/10.5281/zenodo.3533868  
+Why it matters: a documented 100-title English novel corpus with public-domain source texts and CC BY 4.0 textual markup. Useful as a curated reference subset, not a representative 200 MB general-English corpus.
+
+**[R67]** Harvard Library. "Harvard Library Public Domain Corpus."  
+https://library.harvard.edu/services-tools/harvard-library-public-domain-corpus  
+Why it matters: provides access by request to a large, metadata-rich collection of digitized public-domain books. Use is limited to non-profit, educational, and research purposes under its terms, and Harvard explicitly notes that copyright information may be incomplete or difficult to determine.
+
+**[R68]** Wikisource. "Copyright policy."  
+https://en.wikisource.org/wiki/Wikisource:Licensing  
+Why it matters: documents the licensing of Wikisource contributions, generally CC BY-SA 4.0 and GFDL, and its focus on free source texts. Relevant to using transcribed works while preserving attribution and license obligations.
+
+**[R69]** CLARIN ERIC. "The Corpus of Late Modern English Texts, version 3.1."  
+https://www.clarin.eu/resource-families/corpus-late-modern-english-texts-version-31  
+Why it matters: documents a 34-million-word corpus of British and Irish texts from 1710–1920 across fiction, non-fiction, drama, letters, treatises, and other writing. Its CC BY-NC-SA 4.0 license is a limitation for a project that may later be commercial.
+
+**[R70]** PleIAs. "Common Corpus" dataset card and documentation.  
+https://huggingface.co/datasets/PleIAs/common_corpus  
+Why it matters: describes a very large multi-source collection with document-level metadata fields for source, language, date, creator, license, and text. Its collections include public-domain culture, government, science, code, web material, and structured semantic data, so any Rebirth subset must be filtered to the chosen definition of human-authored prose and checked for machine-generated transformations.

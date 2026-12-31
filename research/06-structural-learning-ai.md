@@ -1,7 +1,7 @@
 # 06 — Structural Learning AI
 
 **Rebirth AI 1**
-**Research status:** candidate design grounded in symbolic program learning and library-learning research.
+**Research status:** candidate design grounded in symbolic program learning and library-learning research. Its early emphasis on procedure-library abstraction is only one hypothesis; document 18 and MECH-0 require active action-model learning, predicate invention, trace reuse, and specialist baselines to compete before a design is selected. No full implementation is approved.
 **Core question:** Can a system turn individual experiences into reusable computational concepts that make future problems easier to solve?
 
 ## 1. What this AI is

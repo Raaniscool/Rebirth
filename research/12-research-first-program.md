@@ -340,3 +340,18 @@ Three candidate learning architectures were compared:
 The active counterexample-guided approach is the current leading hypothesis, with a custom deterministic symbolic environment proposed as its trainer. This is not an implementation approval. The next task is to specify and compare candidate mechanism languages and search methods, then challenge the leading design against trace, ILP, and finite-state baselines.
 
 The next roadmap research tracks remain Self-Organizing AI, Architecture Discovery AI, and Association AI/corpus strategy. Research-first approval gates still apply to every system.
+
+
+## 10. Research progress update — session 05 complete
+
+Self-Organizing AI's substrate and trainer comparison is documented in [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md).
+
+Four candidate families were compared:
+- Reaction-Graph Organization;
+- Cellular Morphogenetic Computation;
+- Stigmergic Adaptive Components;
+- Decentralized Evolving Ecosystem.
+
+The current leading direction is a graph-based local-interaction reaction substrate, with stigmergic traces treated as an optional memory mechanism. A custom simulator is likely required. Decentralized reproduction and selection remain a later experimental extension.
+
+The central unresolved question is local credit assignment: how components can adapt based on useful consequences without a global controller distributing task rewards. No implementation is approved. The next planned deep-dive track is Architecture Discovery AI.

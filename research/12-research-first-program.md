@@ -391,3 +391,18 @@ The trainer decision is a corpus ingestion and experiment pipeline. A separate d
 The 200 MB target is defined as 200,000,000 bytes of cleaned, uncompressed UTF-8 English prose. The written OANC subset is a strong contemporary anchor, while Project Gutenberg works can provide historical and literary breadth after individual source and rights review. Association norms and annotated lexical resources remain separate evaluation assets, not part of the raw prose corpus.
 
 The first deep-dive research sessions are now complete for all four AI tracks. No architecture has passed implementation approval. The next phase is to challenge the leading candidates, compare their precise representations and learning procedures, and turn the corpus-source shortlist into a small auditable pilot before any large-scale assembly.
+
+
+## 13. Research progress update — session 08 complete
+
+The cross-architecture design challenge is documented in [18-cross-architecture-design-challenge.md](18-cross-architecture-design-challenge.md). It challenges the current leading candidates for all four systems and records the simpler alternatives and experiments required before implementation.
+
+The review does not approve any architecture:
+- **Structural Learning:** ACML remains a candidate, but active and passive synthesis, ILP, finite-state learning, and trace-based reuse must be compared. Mechanism-language expressiveness and overfitting are central risks.
+- **Self-Organizing:** local-interaction adaptation remains the core research claim, but reaction graphs, spatial systems, and stigmergic substrates must be compared. Fixed, random, and centralized controls are required to show that local adaptation is actually useful.
+- **Architecture Discovery:** executable architecture search remains the goal, but TCGA and quality-diversity are no longer assumed to be the default. Program, graph, and grammar representations should first be compared using simple search under matched budgets.
+- **Association:** the hybrid is no longer the default starting point. Establish count-based and PPMI baselines first; add typed graphs, sense handling, spreading activation, and language-generation modules only when held-out tests show additive value.
+
+The shared design rule is that complexity must earn its place through controlled results. Use held-out tasks, matched information and compute budgets, ablations, explicit failure criteria, and a locked final evaluation set. Keep the four learning engines independent while allowing shared experiment logging and resource measurement.
+
+**Implementation status:** all four AIs remain unapproved. No 200 MB corpus has been assembled. The next work is to finish competing design specifications and the smallest experiments that can falsify weak candidates, rather than beginning full implementations.

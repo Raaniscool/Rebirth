@@ -222,3 +222,46 @@ Why it matters: surveys families of local-rule discrete dynamical systems. Cellu
 https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2021.750779/full  
 DOI: https://doi.org/10.3389/fevo.2021.750779  
 Why it matters: distinguishes population-based evolutionary optimization from richer digital ecosystems with interaction, resource constraints, and changing environments.
+
+
+## Research session 02 — Association AI
+
+**[R45]** Nastase, V., Mihalcea, R., & Radev, D. (2015). "A Survey of Graphs in Natural Language Processing." *Natural Language Engineering*.  
+https://www.cambridge.org/core/journals/natural-language-engineering/article/survey-of-graphs-in-natural-language-processing/FBD7890F0A3C7AD8C3F3C4E3582EA929  
+Why it matters: surveys graph representations in NLP, including nodes for words, senses, phrases, and documents, and edges for co-occurrence, syntax, and similarity. It also discusses scalability challenges.
+
+**[R46]** Borge-Holthoefer, J. & Arenas, A. (2010). "Semantic Networks: Structure and Dynamics." *Entropy*, 12(5), 1264–130ас.  
+https://www.mdpi.com/1099-4300/12/5/1264/  
+Why it matters: studies semantic networks and their structure. Useful for understanding how co-occurrence choices can create either missed associations or spurious links.
+
+**[R47]** "An overview of word and sense similarity." *Natural Language Engineering* (2018).  
+https://www.cambridge.org/core/journals/natural-language-engineering/article/an-overview-of-word-and-sense-similarity/8516094B74E1B1A32EE64226B6E7C298  
+Why it matters: reviews word and sense similarity, including distributional approaches that infer semantic properties from usage contexts.
+
+**[R48]** Evert, S. (2016). "The Wordspace Package: An Overview."  
+https://cran.csail.mit.edu/web/packages/wordspace/vignettes/wordspace-intro.html  
+Why it matters: practical introduction to distributional semantic models based on term-context and term-term co-occurrence statistics.
+
+**[R49]** Erk, K. (2012). "Vector Space Models of Word Meaning and Phrase Meaning: A Survey." *Language and Linguistics Compass*.  
+https://compass.onlinelibrary.wiley.com/doi/10.1002/lnco.362  
+Why it matters: survey of distributional representations for words and phrases, providing an important comparison point for AAI.
+
+**[R50]** "A framework for enriching lexical semantic resources with distributional semantics." *Natural Language Engineering* (2018).  
+https://www.cambridge.org/core/journals/natural-language-engineering/article/abs/framework-for-enriching-lexical-semantic-resources-with-distributional-semantics/4C959E0FE08C3348A116CC59FF24BDDE  
+Why it matters: explores combining corpus-derived distributional information with lexical semantic networks and typed relations.
+
+**[R51]** Steyvers, M. & Tenenbaum, J. B. (2001). "The Large-Scale Structure of Semantic Networks."  
+https://arxiv.org/abs/cond-mat/0110012  
+Why it matters: analyzes the structure and growth of word-association networks, WordNet, and thesaurus networks.
+
+**[R52]** "Divergent semantic integration." *Behavior Research Methods* (2022).  
+https://link.springer.com/article/10.3758/s13428-022-01986-2  
+Why it matters: relevant to computational measures of semantic association and creative connections between concepts.
+
+**[R53]** "Automating Lexical Graph Construction with Large Language Models." (2025).  
+https://www.mdpi.com/2673-9585/5/4/24  
+Why it matters: a recent example of large-scale typed lexical graph construction. Its use of an LLM makes it a comparison reference, not a direct model for a from-scratch AAI.
+
+**[R54]** Baroni, M. & Lenci, A. (2010). "Distributional Memory: A General Framework for Corpus-Based Semantics." *Computational Linguistics*, 36(4), 673–721.  
+https://aclanthology.org/J10-4006/  
+Why it matters: develops a corpus-based framework for representing words and the relational contexts in which they occur.

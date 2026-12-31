@@ -374,7 +374,7 @@ To construct a sentence, AAI needs to learn:
 
 A 2021 systematic review identified 43 studies of unsupervised grammar induction, including 33 original implementations. It found that many computational systems treated grammar as a formal hierarchical system that could be induced from text, while other theories and evidence suggest that usage-based, incremental sequence learning is important. See [R62].
 
-A 2024 paper argues that language acquisition is not equivalent to simply reverse-engineering a string-generating grammar from written examples, because actual language use is shaped by many non-grammatical systems. This is a useful caution about what our corpus can and cannot teach. See [R106].
+A 2024 paper argues that language acquisition is not equivalent to simply reverse-engineering a string-generating grammar from written examples, because actual language use is shaped by many non-grammatical systems. This is a useful caution about what our corpus can and cannot teach. See [R104].
 
 ### Candidate language-generation approaches
 
@@ -492,9 +492,9 @@ Other human-authored works may be included if their author, source, license, and
 
 **Wikisource:** its user contributions are generally under CC BY-SA 4.0 and GFDL, with source-text copyright requiring separate attention. It may be useful, but contributor history and share-alike obligations add complexity. It should not be part of the initial corpus until the project has a source-specific policy. See [R68].
 
-**OpenStax:** its textbooks are under CC BY-NC-SA 4.0, which prohibits commercial use and imposes share-alike conditions. If Rebirth may eventually be commercial, exclude this source from the core corpus unless a separate permission is obtained. See [R104].
+**OpenStax:** its textbooks are under CC BY-NC-SA 4.0, which prohibits commercial use and imposes share-alike conditions. If Rebirth may eventually be commercial, exclude this source from the core corpus unless a separate permission is obtained. See [R105].
 
-**PubMed Central:** only the Open Access Subset provides programmatic full-text access for bulk use. Individual article licenses still matter. If scientific writing is included, select articles with compatible rights such as CC BY or CC0 and record article-level terms. Do not bulk-download other PMC full-text articles. See [R105].
+**PubMed Central:** only the Open Access Subset provides programmatic full-text access for bulk use. Individual article licenses still matter. If scientific writing is included, select articles with compatible rights such as CC BY or CC0 and record article-level terms. Do not bulk-download other PMC full-text articles. See [R106].
 
 ### 12.5 Corpus diversity
 

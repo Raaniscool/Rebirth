@@ -374,7 +374,7 @@ To construct a sentence, AAI needs to learn:
 
 A 2021 systematic review identified 43 studies of unsupervised grammar induction, including 33 original implementations. It found that many computational systems treated grammar as a formal hierarchical system that could be induced from text, while other theories and evidence suggest that usage-based, incremental sequence learning is important. See [R62].
 
-A 2024 paper argues that language acquisition is not equivalent to simply reverse-engineering a string-generating grammar from written examples, because actual language use is shaped by many non-grammatical systems. This is a useful caution about what our corpus can and cannot teach. See [R103].
+A 2024 paper argues that language acquisition is not equivalent to simply reverse-engineering a string-generating grammar from written examples, because actual language use is shaped by many non-grammatical systems. This is a useful caution about what our corpus can and cannot teach. See [R106].
 
 ### Candidate language-generation approaches
 
@@ -460,13 +460,13 @@ The most promising initial mix is:
 
 **Anchor source — Open American National Corpus (OANC)**
 
-The OANC contains roughly 15 million words of contemporary American English and is described by its project as open and unrestricted for use and redistribution. Its contents include both written material and spoken transcripts. The written subset contains multiple types of texts, including technical writing, fiction, travel material, letters, nonfiction, and journal text. The written component is the relevant part for the 200 MB project; spoken transcripts must be excluded from the main corpus. See [R96] and [R97].
+The OANC contains roughly 15 million words of contemporary American English and is described by its project as open and unrestricted for use and redistribution. Its contents include both written material and spoken transcripts. The written subset contains multiple types of texts, including technical writing, fiction, travel material, letters, nonfiction, and journal text. The written component is the relevant part for the 200 MB project; spoken transcripts must be excluded from the main corpus. See [R99] and [R100].
 
 The OANC project's contribution criteria specify that materials were originally produced in or after 1990, the authors or speakers are native speakers of American English, contributors own the copyright or the material is public domain, documents should have at least 1,000 words, and the content should mainly consist of language rather than tables or formulas. These are unusually useful provenance rules. However, the OANC's American-English and contributor criteria are a specific sampling choice, not a balanced representation of all English varieties. See [R98].
 
 **Historical and literary source — Project Gutenberg**
 
-Project Gutenberg accepts digitized written works that are not restricted by US copyright, and it requires source evidence and proofreading. Its collection includes books and other written forms such as manuals, pamphlets, periodicals, travelogues, theses, journals, and chapbooks. See [R55] and [R99].
+Project Gutenberg accepts digitized written works that are not restricted by US copyright, and it requires source evidence and proofreading. Its collection includes books and other written forms such as manuals, pamphlets, periodicals, travelogues, theses, journals, and chapbooks. See [R55]–[R57].
 
 Important cautions:
 - Gutenberg's current policy acknowledges that older parts of the collection may differ from current policy.
@@ -486,9 +486,9 @@ Other human-authored works may be included if their author, source, license, and
 
 **Small World of Words (SWOW-EN18):** contains human-provided free associations for more than 12,000 cue words and more than 80,000 participants. It is excellent for measuring whether AAI discovers associations that resemble human judgments, but it is not long-form prose. The released data use CC BY-NC-ND 3.0. Treat it as a separate optional research benchmark, not part of the 200 MB corpus or a future commercial-use training set unless permission and license implications are resolved. See [R93].
 
-**MASC:** the Manually Annotated Sub-Corpus contains about 500,000 words of contemporary American English in a broad range of genres and has manually produced or validated linguistic annotations. A sentence corpus includes WordNet 3.1 sense annotations for 114 selected polysemous words. This is valuable for evaluation and diagnosis, not a substitute for the larger training corpus. See [R95] and [R101].
+**MASC:** the Manually Annotated Sub-Corpus contains about 500,000 words of contemporary American English in a broad range of genres and has manually produced or validated linguistic annotations. A sentence corpus includes WordNet 3.1 sense annotations for 114 selected polysemous words. This is valuable for evaluation and diagnosis, not a substitute for the larger training corpus. See [R101] and [R102].
 
-**Open English WordNet:** a lexical resource, not a prose corpus. It is released under CC BY 4.0 and can serve as an external lexical reference or baseline. Keep it separate from raw corpus training so that we can measure what AAI discovers from text rather than what it was given as a dictionary. See [R102].
+**Open English WordNet:** a lexical resource, not a prose corpus. It is released under CC BY 4.0 and can serve as an external lexical reference or baseline. Keep it separate from raw corpus training so that we can measure what AAI discovers from text rather than what it was given as a dictionary. See [R103].
 
 **Wikisource:** its user contributions are generally under CC BY-SA 4.0 and GFDL, with source-text copyright requiring separate attention. It may be useful, but contributor history and share-alike obligations add complexity. It should not be part of the initial corpus until the project has a source-specific policy. See [R68].
 

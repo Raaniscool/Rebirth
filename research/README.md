@@ -1,25 +1,28 @@
 # Rebirth Research
 
-Research and design notes for three independent experimental AI architectures that avoid conventional neural-network layers and weight training as their core mechanism.
+Research and design notes for four distinct experimental AI architectures. The first three have a strict non-neural core requirement. Association AI is a separate research track whose architecture remains open to evidence-based comparison.
 
-## The three Rebirth AIs
+## The four Rebirth AIs
 
-| AI | Main question | What it learns |
+| AI | Main question | What it learns or develops |
 |---|---|---|
-| **Structural Learning AI** | Can an AI discover reusable concepts and procedures from experience? | A growing library of executable abstractions |
-| **Self-Organizing AI** | Can useful computational organization emerge from local interactions? | Functional structures, interaction patterns, and local rules |
-| **Architecture Discovery AI** | Can an AI discover better ways to compute and learn? | Candidate algorithms and complete system blueprints |
+| **Structural Learning AI** | Can a system discover reusable concepts and procedures from experience? | A growing library of executable abstractions and mechanisms |
+| **Self-Organizing AI** | Can useful computational organization emerge and adapt through local interactions? | Functional structures, interaction patterns, and locally maintained organization |
+| **Architecture Discovery AI** | Can a system discover new ways to compute and learn? | Candidate algorithms and complete computational blueprints |
+| **Association AI** | Can a system discover and use relationships among words, concepts, events, and language structures? | A contextual network or other representation of associations and language patterns |
 
-These are separate systems with separate learning loops. They should share a benchmark harness, not a hidden common neural model.
+These are independent research tracks with separate learning loops. Shared benchmarks and logging are acceptable; a hidden shared learning engine is not assumed.
 
 ## Research principles
 
-1. Separate prior art from invention. A new name is not evidence of novelty.
+1. Separate prior art from Rebirth hypotheses. A new name is not evidence of novelty.
 2. Describe mechanisms precisely: units, state, operations, learning, memory, control, and resource costs.
-3. Build the smallest falsifiable experiment.
-4. Measure learning and generalization, not just task performance.
-5. Do not assume intelligence emerges automatically. Self-organization requires a substrate, local rules, feedback, interaction, and a way for outcomes to affect future structure.
-6. Keep neural methods out of core designs. Neural baselines may be used for comparison, but the three proposed architectures must not depend on neurons, neural layers, neural search policies, or backpropagation.
+3. Research and compare alternative designs before implementation.
+4. Measure learning and generalization, not just task performance or structural complexity.
+5. Keep the core of Structural Learning, Self-Organizing, and Architecture Discovery free from conventional neural layers trained through learned connection weights or backpropagation. Neural baselines may be used for comparison.
+6. Association AI is not restricted to a neural or non-neural approach; its architecture must be chosen by research and fair comparison.
+7. Treat trainers as experimental instruments. They must not leak hidden rules or directly construct the capability being tested.
+8. Keep source links, corpus provenance, experiment configurations, failures, and decisions traceable.
 
 ## Folder map
 
@@ -30,19 +33,26 @@ These are separate systems with separate learning loops. They should share a ben
 | [03-rebirth-opportunities.md](03-rebirth-opportunities.md) | Initial ideas and novelty checks |
 | [04-experimental-roadmap.md](04-experimental-roadmap.md) | Shared benchmark plan |
 | [05-references.md](05-references.md) | Source bibliography |
-| [06-structural-learning-ai.md](06-structural-learning-ai.md) | Focused research and proposed design for AI 1 |
-| [07-self-organizing-ai.md](07-self-organizing-ai.md) | Focused research and proposed design for AI 2 |
-| [08-architecture-discovery-ai.md](08-architecture-discovery-ai.md) | Focused research and proposed design for AI 3 |
-| [09-three-ai-build-plan.md](09-three-ai-build-plan.md) | Differences, shared tests, and staged development |
-| [10-learning-without-weight-updates.md](10-learning-without-weight-updates.md) | Research session on alternative learning mechanisms and a proposed first experiment |
+| [06-structural-learning-ai.md](06-structural-learning-ai.md) | Structural Learning initial research |
+| [07-self-organizing-ai.md](07-self-organizing-ai.md) | Self-Organizing initial research and evolving status |
+| [08-architecture-discovery-ai.md](08-architecture-discovery-ai.md) | Architecture Discovery initial research |
+| [09-three-ai-build-plan.md](09-three-ai-build-plan.md) | Original three-track comparison and benchmark plan |
+| [10-learning-without-weight-updates.md](10-learning-without-weight-updates.md) | Research on alternative learning mechanisms |
+| [11-association-ai.md](11-association-ai.md) | Association AI architecture and corpus-learning hypotheses |
+| [12-research-first-program.md](12-research-first-program.md) | Research-before-implementation program for all four AIs |
+| [13-research-audit-and-open-problems.md](13-research-audit-and-open-problems.md) | Evidence audit and unresolved questions |
+| [14-structural-learning-deep-dive.md](14-structural-learning-deep-dive.md) | Structural Learning candidate architectures and trainer research |
+| [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md) | Self-Organizing substrates, adaptation mechanisms, and trainer research |
 
 ## Current status
 
-**Research stage:** focused literature review completed for the three tracks, followed by a mechanism-focused session on learning without neural weight updates. No architecture has been implemented or validated yet. These designs are research hypotheses, not established discoveries or claims of novelty.
+**Research stage:** active. The four architectures are not implementation-ready. Structural Learning has three candidate learning architectures under comparison. Self-Organizing has four candidate substrate/adaptation families under comparison. Architecture Discovery and Association still require their deep-dive sessions. The 200 MB human-authored English corpus has not yet been assembled; its sourcing and acceptance process remains a research task.
+
+All designs are hypotheses until tested. Research claims should be traceable to sources, and a successful toy experiment should be described only as evidence for that specific capability.
 
 ## Project question
 
-Can three different non-neural computational approaches learn useful representations, procedures, and internal organization from experience, and can we measure where each approach succeeds or fails?
+Can four different computational approaches learn or develop useful capabilities through distinct mechanisms, and can we establish through controlled research and experiments where each approach succeeds, fails, and generalizes?
 
 ## Vocabulary
 
@@ -50,9 +60,9 @@ Can three different non-neural computational approaches learn useful representat
 - **Representation:** how a system encodes what it knows or observes.
 - **Learning rule:** procedure by which experience changes the system.
 - **Self-organization:** global structure or behavior arising from local interactions.
-- **Structural learning:** learning new reusable representations or procedures, not just filling a fixed memory.
+- **Structural learning:** discovering reusable representations, mechanisms, or procedures.
 - **Architecture discovery:** searching for changes to the computational method or system blueprint itself.
 - **Open-endedness:** sustained production of novelty or complexity. Complexity growth alone is not enough to show useful intelligence.
 - **Non-neural:** not built around artificial neurons and learned connection weights. It does not automatically mean non-mathematical, non-statistical, or non-learning.
 
-The three AIs must be evaluated independently before we consider combining any mechanisms.
+Each AI must be evaluated independently before we consider combining mechanisms.

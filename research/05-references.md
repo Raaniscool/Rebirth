@@ -360,3 +360,26 @@ Why it matters: introduces the L* algorithm for learning regular sets through me
 **[R75]** Cropper, A. & Muggleton, S. H. (2016). "Learning Higher-Order Logic Programs through Abstraction and Invention." In *Proceedings of the Twenty-Fifth International Joint Conference on Artificial Intelligence*, pp. 1418–1423.  
 https://ijcai.org/proceedings/2016/204  
 Why it matters: explores learning higher-order logical abstractions and inventing predicates to reduce program complexity and improve learning in the studied domains.
+
+
+## Research session 05 — Self-Organizing AI substrates and adaptation
+
+**[R76]** Gershenson, C. (2025). "Self-organizing systems: what, how, and why?" *npj Complexity*, 2, Article 10.  
+https://doi.org/10.1038/s44260-025-00031-5  
+Why it matters: recent review of self-organization across physics, biology, computing, robotics, and AI. It emphasizes the need to specify the scale and function being described, and distinguishes global behavior emerging from internal interactions from centralized control.
+
+**[R77]** Heylighen, F., Beigi, S., & Veloz, T. (2024). "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems." *Systems*, 12(4), 111.  
+https://doi.org/10.3390/systems12040111  
+Why it matters: reviews reaction networks, closure, self-maintenance, resilience, modular organizations, and higher-order agents. Provides a formal basis for exploring self-maintaining computational organizations, while not equating self-maintenance with task learning.
+
+**[R78]** Marcovici, I. (2025). "Cellular automata and self-organisation phenomena." *ESAIM: Proceedings and Surveys*, 80, 17–25.  
+https://doi.org/10.1051/proc/202580017  
+Why it matters: surveys local-rule cellular automata and inverse self-organization problems including synchronization, density classification, and self-correcting tilings. Useful for distributed computation benchmarks and understanding limits of local rules.
+
+**[R79]** Salman, M., Garzón Ramos, D., & Birattari, M. (2024). "Automatic design of stigmergy-based behaviours for robot swarms." *Communications Engineering*, 3, Article 30.  
+https://doi.org/10.1038/s44172-024-00175-7  
+Why it matters: demonstrates automatic offline design of swarm controllers using artificial pheromone-based stigmergy. The resulting collectives exhibited spatial organization, memory, and communication. Important distinction: the behavior design was optimized in simulation before deployment, so the study does not by itself demonstrate online self-learning by the robots.
+
+**[R80]** Bredeche, N., Haasdijk, E., & Prieto, A. (2018). "Embodied Evolution in Collective Robotics: A Review." *Frontiers in Robotics and AI*, 5, Article 12.  
+https://doi.org/10.3389/frobt.2018.00012  
+Why it matters: reviews decentralized, online evolution in robot collectives, including local genome exchange and selection. Provides mechanisms and open questions for adaptation without a central evolutionary controller.

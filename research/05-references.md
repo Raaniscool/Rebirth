@@ -230,7 +230,7 @@ Why it matters: distinguishes population-based evolutionary optimization from ri
 https://www.cambridge.org/core/journals/natural-language-engineering/article/survey-of-graphs-in-natural-language-processing/FBD7890F0A3C7AD8C3F3C4E3582EA929  
 Why it matters: surveys graph representations in NLP, including nodes for words, senses, phrases, and documents, and edges for co-occurrence, syntax, and similarity. It also discusses scalability challenges.
 
-**[R46]** Borge-Holthoefer, J. & Arenas, A. (2010). "Semantic Networks: Structure and Dynamics." *Entropy*, 12(5), 1264–1304.  
+**[R46]** Borge-Holthoefer, J. & Arenas, A. (2010). "Semantic Networks: Structure and Dynamics." *Entropy*, 12(5), 1264–1302.  
 https://www.mdpi.com/1099-4300/12/5/1264/  
 Why it matters: studies semantic networks and their structure. Useful for understanding how co-occurrence choices can create either missed associations or spurious links.
 
@@ -262,6 +262,21 @@ Why it matters: relevant to computational measures of semantic association and c
 https://www.mdpi.com/2673-9585/5/4/24  
 Why it matters: a recent example of large-scale typed lexical graph construction. Its use of an LLM makes it a comparison reference, not a direct model for a from-scratch AAI.
 
-**[R54]** Baroni, M. & Lenci, A. (2010). "Distributional Memory: A General Framework for Corpus-Based Semantics." *Computational Linguistics*.  
+**[R54]** Baroni, M. & Lenci, A. (2010). "Distributional Memory: A General Framework for Corpus-Based Semantics." *Computational Linguistics*, 36(4), 673–721.  
 https://aclanthology.org/J10-4006/  
 Why it matters: develops a corpus-based framework for representing words and the relational contexts in which they occur.
+
+
+## Research session 03 — corpus provenance and curation
+
+**[R55]** Project Gutenberg. "Collection Development Policy."  
+https://www.gutenberg.org/policy/collection_development.html  
+Why it matters: describes the collection's source works, digitization and proofreading processes, eligibility requirements, and known legacy exceptions. This makes it a promising source for a carefully audited human-authored text corpus, not an automatically clean dataset.
+
+**[R56]** Project Gutenberg. "Information About Robot Access to our Pages."  
+https://www.gutenberg.org/policy/robot_access.html  
+Why it matters: gives the official method for obtaining selected ebook files and catalog data. Automated bulk retrieval should use the stated harvest or mirror routes rather than scraping the human-facing site.
+
+**[R57]** Project Gutenberg. "The Project Gutenberg License."  
+https://www.gutenberg.org/policy/license.html  
+Why it matters: explains the distinction between works unrestricted under US copyright law and works distributed with permission, and the conditions associated with the Project Gutenberg trademark. Each selected ebook still needs its own rights and license check.

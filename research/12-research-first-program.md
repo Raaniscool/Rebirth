@@ -371,3 +371,23 @@ Search methods compared include bounded enumerative/constraint-guided synthesis,
 The trainer decision is a custom architecture evaluation trainer that measures both outer architecture search and each candidate's inner learning process. Search evaluation must be protected against adaptive holdout overfitting. No implementation is approved.
 
 The next planned deep-dive track is Association AI and the human-authored English corpus strategy.
+
+
+## 12. Research progress update — session 07 complete
+
+Association AI and the human-authored English corpus are documented in [17-association-ai-deep-dive.md](17-association-ai-deep-dive.md).
+
+Four architecture families and a hybrid were compared:
+- Sparse Distributional Memory;
+- Typed Associative Knowledge Graph;
+- Spreading-Activation Associative Memory;
+- Predictive Language Association Model;
+- Hybrid Associative Learner.
+
+The current leading hypothesis is a hybrid with sparse distributional discovery, an explicit evidence-backed association store, context/sense tracking, bounded associative retrieval, and a separate sequence/grammar learner. Because Association AI is not restricted to a non-neural core, predictive neural models remain valid comparison candidates.
+
+The trainer decision is a corpus ingestion and experiment pipeline. A separate dynamic simulator is not currently necessary, though a small synthetic-language generator may help isolate specific capabilities.
+
+The 200 MB target is defined as 200,000,000 bytes of cleaned, uncompressed UTF-8 English prose. The written OANC subset is a strong contemporary anchor, while Project Gutenberg works can provide historical and literary breadth after individual source and rights review. Association norms and annotated lexical resources remain separate evaluation assets, not part of the raw prose corpus.
+
+The first deep-dive research sessions are now complete for all four AI tracks. No architecture has passed implementation approval. The next phase is to challenge the leading candidates, compare their precise representations and learning procedures, and turn the corpus-source shortlist into a small auditable pilot before any large-scale assembly.

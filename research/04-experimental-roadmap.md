@@ -23,7 +23,7 @@ The first three AIs retain a strict non-neural core requirement. Association AI 
 
 The first pilot is specified in [19-mech0-experimental-spec.md](19-mech0-experimental-spec.md), implemented in [experiments/mech0/](../experiments/mech0/), and analyzed in [20-mech0-pilot-results.md](20-mech0-pilot-results.md).
 
-The pilot tests selection among 48 explicit mechanism hypotheses. It does not yet test unrestricted predicate invention. Add action-model learning, ILP, finite-state, and trace-reuse baselines before promoting the claim.
+The pilot tests selection among 48 explicit mechanism hypotheses. It does not yet test unrestricted predicate invention. The next proposed test is [MECH-1 cross-domain concept invention and reuse](21-cross-domain-concept-reuse.md), which must compare action-model learning, ILP predicate invention, transfer learning, and program-library baselines.
 
 ### Track B — Association: sparse count/PPMI baseline
 

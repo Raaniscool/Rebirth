@@ -368,7 +368,7 @@ The current tasks are all network-like. Even a strong result would establish a r
 
 The following Session 11 recommendation was completed in documents 23 and 24. Those later documents supersede this section's open-item list and readiness assessment. The current next step is Session 13: review the technical-spike design and validate candidate-space fairness before writing the small simulator.
 
-Session 11 was intended to produce the formal candidate DSL and environment API specification. It was expected to settle:
+Session 11 produced the initial candidate DSL and environment API in document 23. Session 12 specified the first environment proposal in document 24. Session 13 audited and corrected both in document 25. The next step is the Session 14 technical spike. The original Session 11 checklist was:
 
 - exact fact, action, and transition records;
 - how invented predicates receive argument roles and types;

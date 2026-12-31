@@ -1,4 +1,4 @@
-# 09 — Three-AI Research and Build Plan
+# 09 — Three-AI Research and Build Plan\n\n**Historical note:** this document predates Association AI and the four-track research-first plan. It is retained for provenance; it is not the current build order or implementation approval.
 
 ## 1. The three independent goals
 

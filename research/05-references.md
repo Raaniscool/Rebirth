@@ -499,3 +499,27 @@ Why it matters: documents the CC BY-NC-SA 4.0 license used by OpenStax textbooks
 **[R106]** U.S. National Library of Medicine. "Can I Bulk-Download Full-Text Articles from PubMed Central for My Research?"  
 https://support.nlm.nih.gov/knowledgebase/article/KA-03584/en-us  
 Why it matters: explains that programmatic bulk access is provided for the PubMed Central Open Access Subset, not for all PMC full-text articles, because publisher permissions vary. Article-level licenses must still be checked before corpus inclusion.
+
+
+## Research session 08 — cross-architecture design challenge
+
+**[R107]** Padhi, S., Millstein, T., Nori, A., & Sharma, R. (2019). "Overfitting in Synthesis: Theory and Practice." *Computer Aided Verification (CAV 2019)*, Lecture Notes in Computer Science, 11561, 315–334.  
+https://doi.org/10.1007/978-3-030-25540-4_17  
+Extended version: https://arxiv.org/abs/1905.07457  
+Why it matters: demonstrates a tradeoff between grammar expressiveness and synthesis performance, and analyzes overfitting in counterexample-guided syntax-guided synthesis. Relevant to Structural Learning's mechanism language and Architecture Discovery's candidate language.
+
+**[R108]** Gershenson, C. (2025). "Self-organizing systems: what, how, and why?" *npj Complexity*, 2, Article 10.  
+https://www.nature.com/articles/s44260-025-00031-5  
+Why it matters: a recent review framing self-organization, emergence, information, and complexity across fields. Useful for insisting that self-organization be operationally defined for each experiment rather than treated as a synonym for useful learning.
+
+**[R109]** Mao, S., Huebner, P. A., & Willits, J. A. (2024). "Spatial Versus Graphical Representation of Distributional Semantic Knowledge." *Psychological Review*, 131(1), 104–137.  
+https://doi.org/10.1037/rev0000451  
+Why it matters: compares spatial and graphical distributional semantic models and reports gains for a graphical spreading-activation model on a controlled artificial-world corpus and verb-noun selection-preference task. This motivates testing graph-based association, but does not establish general superiority on natural language.
+
+**[R110]** Qian, C., Xue, K., & Wang, R.-J. (2024). "Quality-Diversity Algorithms Can Provably Be Helpful for Optimization." *Proceedings of the Thirty-Third International Joint Conference on Artificial Intelligence (IJCAI-24)*, 6994–7002.  
+https://www.ijcai.org/proceedings/2024/0773.pdf  
+Why it matters: gives theoretical runtime results showing that MAP-Elites can help on particular optimization problem classes. It supports quality-diversity as a serious candidate search method while keeping the conclusion limited to the analyzed settings.
+
+**[R112]** Jurafsky, D. & Martin, J. H. (2026). *Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition with Language Models*, 3rd ed., online manuscript released August 19, 2026, Chapter 3: "N-gram Language Models."  
+https://web.stanford.edu/~jurafsky/slp3/3.pdf  
+Why it matters: provides a current, accessible treatment of n-gram language modeling, including conditional sequence prediction, smoothing, and interpolation. Useful as a transparent language-model baseline for Association AI.

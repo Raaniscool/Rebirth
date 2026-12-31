@@ -1,4 +1,4 @@
-# 01 — Research Field Map
+# 01 — Research Field Map\n\n**Historical note:** this field map records the first Rebirth ideas (including RAE/CTE/TPE) before the project was reorganized into four AI research tracks. Use documents 14–20 and the current roadmap for present design decisions.
 
 ## Executive summary
 

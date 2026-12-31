@@ -108,4 +108,4 @@ Do not claim that:
 
 ## 9. Immediate next step
 
-Build the shared task and evaluation harness first, then start with the smallest Structural Learning AI prototype. It has the clearest initial test and can establish the benchmark before the more speculative self-organization and architecture-search work begins.
+Continue the research-first program in [12-research-first-program.md](12-research-first-program.md). Do not begin implementation solely because Structural Learning has a comparatively clear first experiment. Each of the four AIs must first have a defensible architecture, learning-loop specification, trainer decision, benchmarks, baselines, resource estimate, and design-challenge review.

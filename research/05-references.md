@@ -395,7 +395,7 @@ Why it matters: surveys enumerative, constraint-based, stochastic, and deduction
 https://doi.org/10.3390/info16050401  
 Why it matters: maps 67 search-based program synthesis studies by search method, intent, and representation. Discusses tree, sequence, and rule-based representations, and the growing costs of candidate search and evaluation.
 
-**[R83]** Guham, R., Ao, W., Kelly, S., Boddeti, V., Goodman, E., Banzhaf, W., & Deb, K. (2023). "MOAZ: A Multi-Objective AutoML-Zero Framework." *Proceedings of the Genetic and Evolutionary Computation Conference (GECCO 2023).*  
+**[R83]** Guha, R., Ao, W., Kelly, S., Boddeti, V., Goodman, E., Banzhaf, W., & Deb, K. (2023). "MOAZ: A Multi-Objective AutoML-Zero Framework." *Proceedings of the Genetic and Evolutionary Computation Conference (GECCO 2023).*  
 https://www.hal.cse.msu.edu/papers/multi-objective-automl-zero/  
 Why it matters: studies algorithm discovery with competing performance and complexity objectives, showing why a single fitness score can hide useful trade-offs. Its experiments focus on linear regression tasks.
 

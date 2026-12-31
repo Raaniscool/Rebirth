@@ -1,7 +1,7 @@
 # 17 — Association AI Deep Dive: Learning Connections, Language Structure, and the 200 MB Corpus
 
 **Research session:** 07  
-**Status:** Candidate architecture comparison and corpus plan. No implementation or corpus assembly is approved by this document.  
+**Status:** Historical candidate comparison and corpus plan. Document 18 supersedes the earlier hybrid preference: begin with count/PPMI and add components only when ablations justify them. No implementation or corpus assembly is approved.  
 **Question:** Can an AI discover a large number of useful, evidence-backed relationships from human-written English, organize them by context, retrieve indirect connections, and use what it learned to produce understandable language?
 
 ## 1. Executive conclusion
@@ -92,7 +92,7 @@ The ideal system discovers a broad network without allowing weak evidence to con
 
 Distributional semantics studies how word meaning can be inferred from contexts of use. A common principle is that words appearing in similar contexts may have similar or related meanings.
 
-Traditional models count how target words appear with context features and then transform these counts into weighted representations. PPMI is one common measure that emphasizes co-occurrences that are more informative than their independent frequencies would predict. Comparative evaluations of distributional semantic models study different context definitions, weighting schemes, and dimensionality choices. See [R14], [R48], [R49], and [R93].
+Traditional models count how target words appear with context features and then transform these counts into weighted representations. PPMI is one common measure that emphasizes co-occurrences that are more informative than their independent frequencies would predict. Comparative evaluations of distributional semantic models study different context definitions, weighting schemes, and dimensionality choices. See [R54], [R48], [R49], and [R93].
 
 A key warning: distributional similarity is not the same as a typed relationship. "Dog" and "cat" may have similar contexts, while "dog" and "bark" are associated in a different way. A representation that only measures similarity can confuse these relationship types.
 
@@ -640,3 +640,9 @@ If a simple sparse model performs best at discovering associations, retain it. I
 **Implementation status:** not approved. The next research task is to settle the exact association record format, compare the candidate discovery/retrieval methods, test data-source rights and quality on a small source sample, and define the language-generation benchmark. Only after those decisions should corpus assembly begin.
 
 **The success criterion is not that AAI connects every word to everything. It is that it discovers a broad, diverse network of reliable relationships, preserves their context and evidence, retrieves useful indirect connections, and uses learned language structures to communicate those relationships clearly.**
+
+## 14. Adjacent prior art: never-ending language learning
+
+Association AI should compare itself with **Never-Ending Language Learning (NELL)** [R115]. NELL continuously extracts structured beliefs from text and accumulates a growing knowledge base, using an ontology, seed examples, and iterative learning processes. This makes it a relevant prior-art system for persistent extraction and knowledge accumulation.
+
+NELL is not identical to the proposed Association AI. It focuses on extracting typed entities and relations into a predefined ontology from web text, while Rebirth's Association research also asks how to discover contextual word/concept associations, distinguish word senses, learn sequence and grammatical patterns, and retrieve indirect associations. That difference is a research distinction, not evidence of novelty. Association AI must compare its data representation, relation induction, evidence management, and incremental learning against NELL and other knowledge-base construction systems before claiming a new approach.

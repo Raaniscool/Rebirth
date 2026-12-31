@@ -364,9 +364,11 @@ The current tasks are all network-like. Even a strong result would establish a r
 
 **Decision 5:** Do not code MECH-1 until the learner's predicate-invention language, parameterized concept representation, mapping interface, action-cost model, and baseline reproduction feasibility are specified.
 
-### Next session
+### Original next-session recommendation (completed by documents 23–24)
 
-Session 11 should produce the formal candidate DSL and environment API specification. It should settle:
+The following Session 11 recommendation was completed in documents 23 and 24. Those later documents supersede this section's open-item list and readiness assessment. The current next step is Session 13: review the technical-spike design and validate candidate-space fairness before writing the small simulator.
+
+Session 11 was intended to produce the formal candidate DSL and environment API specification. It was expected to settle:
 
 - exact fact, action, and transition records;
 - how invented predicates receive argument roles and types;

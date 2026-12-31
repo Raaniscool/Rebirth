@@ -181,3 +181,44 @@ Why it matters: explains how evolutionary search can preserve diverse high-quali
 **[R35]** "Stitch: A scalable abstraction learning library." Official implementation and reproducibility resources for the POPL 2023 library-learning work.  
 https://github.com/mlb2251/stitch  
 Why it matters: practical non-neural reference implementation that can be inspected and potentially used as an external baseline for Structural Learning AI.
+
+
+## Research session 01 — non-neural learning mechanisms
+
+**[R36]** Fürst, L., Mernik, M., & Mahnič, V. (2020). "Graph grammar induction." *Advances in Computers*, 116, 133–181.  
+https://www.sciencedirect.com/science/article/pii/S0065245819300294  
+Why it matters: learns concise graph grammars from positive and negative examples, showing that rule structures themselves can be induced rather than merely applied.
+
+**[R37]** Fajfar, I., Rojec, Ž., Bűrmen, Á., Kunaver, M., Tuma, T., Tomažič, S., & Puhan, J. (2024). "Imperative Genetic Programming." *Symmetry*, 16(9), 1146.  
+https://www.mdpi.com/2073-8994/16/9/1146  
+DOI: https://doi.org/10.3390/sym16091146  
+Why it matters: explores evolving executable imperative programs from scratch. It is a useful reference for architecture/program discovery, while also illustrating the computational cost of search.
+
+**[R38]** Wen, M., Spotte-Smith, E. W. C., Blau, S. M., McDermott, M. J., Krishnapriyan, A. S., & Persson, K. A. (2023). "Chemical reaction networks and opportunities for machine learning." *Nature Computational Science*, 3, 12–24.  
+https://www.nature.com/articles/s43588-022-00369-z  
+Why it matters: surveys chemical reaction networks as representations of interacting species and reactions, and discusses opportunities and challenges for information processing.
+
+**[R39]** Fortz, S., Ghassemi, F., Henry, L., Howar, F., Neele, T., Rot, J., et al. (2026). "A research agenda for active automata learning." *International Journal on Software Tools for Technology Transfer*.  
+https://link.springer.com/article/10.1007/s10009-026-00839-z  
+Why it matters: current survey and research agenda for learning state machines through queries and observations, including open challenges and guarantees.
+
+**[R40]** Liu, Z., Peng, N., Shen, M., & Gao, Z. (2026). "Causal Discovery Bench: Can LLMs Autonomously Conduct Effective Experiments?" arXiv:2611.09934.  
+https://arxiv.org/abs/2611.09934  
+Why it matters: introduces an interactive causal-discovery benchmark with controlled experiments and resource limits. Its reported results highlight that experiment selection can be a major difficulty. This is a preprint and evaluates LLM agents, not Rebirth-like architectures.
+
+**[R41]** Jones, I., Swan, J., & Giansiracusa, J. (2024). "Algebraic Dynamical Systems in Machine Learning." *Advances in Computational Mathematics*.  
+https://link.springer.com/article/10.1007/s10485-023-09762-9  
+Why it matters: develops a rewriting-based formalism for dynamical computation. Important caution: a rewrite formalism can describe or embed neural architectures too, so graph rewriting alone does not make a design non-neural.
+
+**[R42]** Heddes, M., Nunes, I., Givargis, T., Nicolau, A., & Veidenbaum, A. (2024). "Hyperdimensional computing: a framework for stochastic computation and symbolic AI." *Journal of Big Data*, 11, 145.  
+https://link.springer.com/article/10.1186/s40537-024-01010-8  
+Why it matters: an alternative computing paradigm using high-dimensional vector-symbolic representations. It is non-standard compared with neural networks, but its vector operations make it a neighboring approach rather than the primary Rebirth direction.
+
+**[R43]** "A comprehensive taxonomy of cellular automata." *Communications in Nonlinear Science and Numerical Simulation*, 140 (2025), 108362.  
+https://doi.org/10.1016/j.cnsns.2024.108362  
+Why it matters: surveys families of local-rule discrete dynamical systems. Cellular automata are useful inspiration for local computation, but complex patterns do not by themselves establish learning or intelligence.
+
+**[R44]** "Digital Evolution for Ecology Research: A Review." *Frontiers in Ecology and Evolution*, 9 (2021).  
+https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2021.750779/full  
+DOI: https://doi.org/10.3389/fevo.2021.750779  
+Why it matters: distinguishes population-based evolutionary optimization from richer digital ecosystems with interaction, resource constraints, and changing environments.

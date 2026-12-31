@@ -218,6 +218,12 @@ The first milestone is modest and falsifiable:
 
 If it cannot pass that test, revise the architecture before scaling. If it can, expand the experiment and compare it with established baselines.
 
-## 12. Key references
+## 12. Research status update
 
-See [05-references.md](05-references.md), entries R45–R54, for the focused bibliography supporting this research session.
+The deeper architecture and corpus comparison is documented in [17-association-ai-deep-dive.md](17-association-ai-deep-dive.md). That report compares sparse distributional memory, typed associative graphs, spreading-activation retrieval, predictive language models, and a hybrid candidate. It also proposes a source-audited 200 MB human-authored prose corpus, with the written OANC subset as a contemporary anchor and individually verified Project Gutenberg works for historical breadth.
+
+The current hybrid direction is a candidate, not an implementation approval. A corpus ingestion and evaluation pipeline is required; a separate dynamic simulator is not currently necessary. Human word-association norms and annotated lexical resources should remain separate evaluation assets, not be counted as raw prose in the 200 MB target.
+
+## 13. Key references
+
+See [05-references.md](05-references.md), entries R45–R54 and R93–R106, for the focused bibliography.

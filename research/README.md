@@ -43,10 +43,11 @@ These are independent research tracks with separate learning loops. Shared bench
 | [13-research-audit-and-open-problems.md](13-research-audit-and-open-problems.md) | Evidence audit and unresolved questions |
 | [14-structural-learning-deep-dive.md](14-structural-learning-deep-dive.md) | Structural Learning candidate architectures and trainer research |
 | [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md) | Self-Organizing substrates, adaptation mechanisms, and trainer research |
+| [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md) | Architecture Discovery representations, search methods, and trainer research |
 
 ## Current status
 
-**Research stage:** active. The four architectures are not implementation-ready. Structural Learning has three candidate learning architectures under comparison. Self-Organizing has four candidate substrate/adaptation families under comparison. Architecture Discovery and Association still require their deep-dive sessions. The 200 MB human-authored English corpus has not yet been assembled; its sourcing and acceptance process remains a research task.
+**Research stage:** active. The four architectures are not implementation-ready. Structural Learning has three candidate learning architectures under comparison. Self-Organizing has four candidate substrate/adaptation families under comparison. Architecture Discovery has three candidate representations and several outer search methods under comparison. Association still requires its deep-dive session. The 200 MB human-authored English corpus has not yet been assembled; its sourcing and acceptance process remains a research task.
 
 All designs are hypotheses until tested. Research claims should be traceable to sources, and a successful toy experiment should be described only as evidence for that specific capability.
 

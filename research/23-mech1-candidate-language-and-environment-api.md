@@ -2,7 +2,7 @@
 
 **Research session:** 11  
 **Date:** 2026-12-30  
-**Status:** Candidate specification, refined for the concrete MECH-1 benchmark by document 24. Not implemented, not preregistered, and not approval for the full Structural Learning AI.  
+**Status:** Candidate specification; its candidate-language and interface details are audited and corrected by Session 13 document 25. Document 25 controls v1 implementation where details conflict. Not implemented, not preregistered, and not approval for the full Structural Learning AI.  
 **Build target:** A small, deterministic, CPU-friendly MECH-1 falsification simulator.
 
 ## 1. Session decision

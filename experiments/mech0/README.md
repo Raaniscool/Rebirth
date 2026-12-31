@@ -17,6 +17,8 @@ python -m unittest -v
 python run_confirmatory.py
 ```
 
+On Windows, double-click `run_mech0.bat` for the quick run or `run_confirmatory.bat` for the frozen 100-seed confirmation. See `RUN_ON_WINDOWS.txt`.
+
 The confirmatory script reproduces the 100 seeds (1000–1099) and 3-query budget specified in research document 19. It writes `confirmatory_summary.json` and `confirmatory_per_seed.csv`.
 
 ## Important limits

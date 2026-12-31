@@ -1,10 +1,10 @@
 # 07 — Self-Organizing AI
 
 **Rebirth AI 2**
-**Research status:** exploratory design. Session 05 compares reaction networks, cellular automata, stigmergy, and decentralized digital evolution. No implementation is approved.
+**Research status:** exploratory design. Session 05 compares reaction networks, cellular automata, stigmergy, and decentralized digital evolution. Document 18 supersedes the early graph-substrate preference: no substrate is selected; compare local, spatial, and stigmergic alternatives plus fixed/random/centralized controls. No implementation is approved.
 **Core question:** Can useful computational structures arise and adapt through local interactions among simple components, without a central controller assembling the whole system?
 
-**Current research direction:** investigate a graph-based local-interaction reaction substrate, with stigmergic traces as an optional memory layer. This is only a leading candidate; see [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md) for the full comparison and open questions.
+**Current research direction:** none selected. Compare reaction graphs, spatial/morphogenetic systems, and stigmergic substrates under matched tasks and budgets. Include classifier-system/bucket-brigade credit as a prior-art baseline; see [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md).
 
 A critical distinction: self-organization, pattern formation, self-maintenance, adaptation, and learning are not interchangeable. A system can form complex patterns without learning. Rebirth must demonstrate persistent improvement on held-out tasks.
 
@@ -187,6 +187,6 @@ This remains the most experimentally uncertain Rebirth track. Artificial chemist
 
 The most difficult unresolved issue is local credit assignment. A system may solve a task through a long chain of interactions, but it is not yet clear how components should know which local changes contributed to success without receiving a central global reward.
 
-**Research status:** see [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md). The leading candidate is a graph-based local-interaction reaction substrate with optional stigmergic memory. A custom simulator is likely required. Decentralized evolution remains a later, separate adaptation mechanism.
+**Research status:** see [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md). No substrate has been selected. A custom simulator is likely required, but the substrate and local-credit mechanism must first be compared against fixed, random, centralized, and classifier-system baselines.
 
 **Next research decision:** study component and reaction representations, compare local credit-assignment mechanisms, and challenge the graph-based candidate against cellular and stigmergic alternatives. Do not begin implementation until the research-first approval gate is met.

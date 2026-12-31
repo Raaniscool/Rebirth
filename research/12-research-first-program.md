@@ -326,3 +326,17 @@ Only after the design challenge and readiness gate should we begin implementatio
 Build the smallest experiment that can falsify the core hypothesis. Do not start with a large polished AI, a dashboard, or a giant trainer. First prove that the proposed learning mechanism works on a narrow task, then expand its environment and capabilities.
 
 **The research phase is complete when we know what we intend to build, why that design is preferable to its alternatives, how it will learn, how we will train or test it, what data it needs, and what evidence would show that it failed.**
+
+
+## 9. Research progress update — session 04 complete
+
+Structural Learning's first deep-dive comparison is documented in [14-structural-learning-deep-dive.md](14-structural-learning-deep-dive.md).
+
+Three candidate learning architectures were compared:
+- Trace-to-Library Learner;
+- Active Counterexample-Guided Mechanism Learner;
+- Relational Predicate-Invention Learner.
+
+The active counterexample-guided approach is the current leading hypothesis, with a custom deterministic symbolic environment proposed as its trainer. This is not an implementation approval. The next task is to specify and compare candidate mechanism languages and search methods, then challenge the leading design against trace, ILP, and finite-state baselines.
+
+The next roadmap research tracks remain Self-Organizing AI, Architecture Discovery AI, and Association AI/corpus strategy. Research-first approval gates still apply to every system.

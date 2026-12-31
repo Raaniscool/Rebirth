@@ -1,7 +1,7 @@
 # 14 — Structural Learning Deep Dive: Candidate Learning Architectures
 
 **Research session:** 04  
-**Status:** Candidate design comparison. No implementation is approved by this document.  
+**Status:** Historical candidate comparison. Its early ACML preference is provisional and is superseded by the cross-track challenge in document 18 and MECH-0 in documents 19–20. No full implementation is approved.  
 **Question:** How should Structural Learning AI discover reusable mechanisms from experience, test whether they are correct, revise them, and build more powerful concepts from them?
 
 ## 1. Executive conclusion
@@ -320,7 +320,19 @@ Its limitations are important:
 
 It gives us a valuable benchmark: if our first mechanism learner cannot beat a specialized finite-state learner on a finite-state task, we may be adding unnecessary complexity.
 
-## 8. Side-by-side comparison
+## 8. Close prior art: relational action-model learning
+
+Structural Learning's current MECH-0 design is close to **relational action-model learning**. Rodrigues, Gérard, and Rouveirol's active relational action-model learner (IRALe) incrementally learns relational action models and uses active exploration to obtain counterexamples that can force model revision [R111]. A 2026 preprint studies conditional and quantified action effects with uncertainty-guided exploration [R113]. These methods overlap directly with our proposed state/action/effect rules, experiment selection, and counterexample revision.
+
+This overlap changes our originality claim. We must not claim that active relational rule learning or counterexample-driven action-model revision is new. The more specific Rebirth question is whether the system can discover compact latent predicates or abstractions from experience and reuse them across tasks, while learning when that transfer is valid. Even this is not assumed novel: predicate invention, relational ILP, and library learning are established adjacent fields [R05], [R75], [R24], and [R25].
+
+MECH-0 does not implement IRALe or OHCAM as baselines. It is currently only a controlled active-versus-random comparison inside a small fixed grammar. Implemented action-model learners must be added before any comparative originality or performance claim.
+
+### Recursion is a hypothesis, not a free capability
+
+The current MECH-0 grammar contains a recursive/unbounded path candidate. The learner is choosing among supplied alternatives; it is not inventing the recursive operator. The next discriminating experiment must run matched versions with (a) finite-depth hypotheses only and (b) an explicitly recursive representation. If the recursive version succeeds only because it was handed the right operator, report that as representation bias rather than autonomous invention.
+
+## 9. Side-by-side comparison
 
 | Criterion | TLL | ACML | RPIL |
 |---|---|---|---|
@@ -335,7 +347,7 @@ It gives us a valuable benchmark: if our first mechanism learner cannot beat a s
 | Trainer need | Trace-producing task environment | Custom interactive symbolic environment | Relational data generator; interactive environment recommended |
 | Best first role | Baseline and later library module | Main candidate | Alternative learner/baseline |
 
-## 9. Recommended direction for Rebirth
+## 10. Recommended direction for Rebirth
 
 The present recommendation is to continue researching **ACML as the primary candidate**, not to approve it for implementation just yet.
 

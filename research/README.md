@@ -34,10 +34,11 @@ These are separate systems with separate learning loops. They should share a ben
 | [07-self-organizing-ai.md](07-self-organizing-ai.md) | Focused research and proposed design for AI 2 |
 | [08-architecture-discovery-ai.md](08-architecture-discovery-ai.md) | Focused research and proposed design for AI 3 |
 | [09-three-ai-build-plan.md](09-three-ai-build-plan.md) | Differences, shared tests, and staged development |
+| [10-learning-without-weight-updates.md](10-learning-without-weight-updates.md) | Research session on alternative learning mechanisms and a proposed first experiment |
 
 ## Current status
 
-**Research stage:** initial focused literature review completed. No architecture has been implemented or validated yet. The three designs below are research hypotheses, not established discoveries or claims of novelty.
+**Research stage:** focused literature review completed for the three tracks, followed by a mechanism-focused session on learning without neural weight updates. No architecture has been implemented or validated yet. These designs are research hypotheses, not established discoveries or claims of novelty.
 
 ## Project question
 

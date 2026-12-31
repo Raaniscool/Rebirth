@@ -548,3 +548,7 @@ Why it matters: foundational treatment of learning classifier systems and the bu
 **[R115]** Carlson, A., Betteridge, J., Kisiel, B., Settles, B., Hruschka, E. R., Jr., & Mitchell, T. M. (2010). "Toward an Architecture for Never-Ending Language Learning." *Proceedings of the Twenty-Fourth AAAI Conference on Artificial Intelligence*, 1306–1313.  
 https://doi.org/10.1609/aaai.v24i1.7519  
 Why it matters: describes NELL, a system that continuously extracts and accumulates structured beliefs from web text using an ontology, seed examples, and iterative learning. It is important adjacent prior art for Association AI's persistent knowledge acquisition, though its goals and architecture differ from Rebirth's proposed contextual association learning and language-structure work.
+
+**[R116]** Zhuo, H. H., & Yang, Q. (2014). "Action-Model Acquisition for Planning via Transfer Learning." *Artificial Intelligence*, 212, 80–103.  
+https://doi.org/10.1016/j.artint.2014.03.004  
+Why it matters: TRAMP transfers action-model information from source domains to a target domain by mapping predicates and actions and using target-domain observations to learn the target model. This is a direct baseline for cross-domain reuse; it also shows that transfer mappings and source-model costs must be counted explicitly.

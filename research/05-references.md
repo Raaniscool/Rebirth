@@ -336,3 +336,27 @@ Why it matters: documents a 34-million-word corpus of British and Irish texts fr
 **[R70]** PleIAs. "Common Corpus" dataset card and documentation.  
 https://huggingface.co/datasets/PleIAs/common_corpus  
 Why it matters: describes a very large multi-source collection with document-level metadata fields for source, language, date, creator, license, and text. Its collections include public-domain culture, government, science, code, web material, and structured semantic data, so any Rebirth subset must be filtered to the chosen definition of human-authored prose and checked for machine-generated transformations.
+
+
+## Research session 04 — Structural Learning candidate mechanisms
+
+**[R71]** Gulwani, S., Polozov, O., & Singh, R. (2017). "Program Synthesis." *Foundations and Trends in Programming Languages*, 4(1–2), 1–119.  
+https://doi.org/10.1561/2500000010  
+Why it matters: broad survey of program synthesis, including syntactic bias, oracle-guided inductive search, enumerative search, constraint solving, stochastic search, and programming by examples.
+
+**[R72]** Yessenov, K. (2016). "Program Synthesis from Execution Traces and Demonstrations." PhD dissertation, Massachusetts Institute of Technology.  
+https://dspace.mit.edu/entities/publication/485ce603-8bb1-4d33-9414-7e75df07983b  
+Why it matters: uses databases of execution traces and partial demonstrations to infer program snippets. Relevant to experience and trace representations, but its demonstrated application is constrained to software-framework usage.
+
+**[R73]** Jeppu, N. Y. (2022). "Learning Symbolic Abstractions from System Execution Traces." DPhil thesis, University of Oxford.  
+https://ora.ox.ac.uk/objects/uuid:f5a0a678-e358-4e81-b64f-ddc8f8c28db7  
+DOI: https://doi.org/10.5287/ora-4rdpegnbm  
+Why it matters: combines SAT and program synthesis to infer finite-state and symbolic abstractions from execution traces, and studies completeness checking with simulation relations.
+
+**[R74]** Angluin, D. (1987). "Learning Regular Sets from Queries and Counterexamples." *Information and Computation*, 75(2), 87–106.  
+https://doi.org/10.1016/0890-5401(87)90052-6  
+Why it matters: introduces the L* algorithm for learning regular sets through membership and equivalence queries, including counterexamples. Provides a formal reference for active learning in finite-state settings.
+
+**[R75]** Cropper, A. & Muggleton, S. H. (2016). "Learning Higher-Order Logic Programs through Abstraction and Invention." In *Proceedings of the Twenty-Fifth International Joint Conference on Artificial Intelligence*, pp. 1418–1423.  
+https://ijcai.org/proceedings/2016/204  
+Why it matters: explores learning higher-order logical abstractions and inventing predicates to reduce program complexity and improve learning in the studied domains.

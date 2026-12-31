@@ -1,6 +1,6 @@
 # 10 — Learning Without Weight Updates
 
-**Status:** Research synthesis and proposed experiment. This document does not claim that the proposed mechanism is novel or that it has demonstrated intelligence.
+**Status:** Research synthesis and bounded MECH-0 experiment record. MECH-0 is a falsification instrument, not approval of the full Structural Learning AI. This document does not claim that the proposed mechanism is novel or that it has demonstrated intelligence.
 
 ## 1. Research question
 
@@ -164,4 +164,4 @@ There is no evidence from this literature review that a non-neural architecture 
 
 The most promising first Rebirth experiment is therefore the Mechanism Learner. It is small enough to implement, has a clear non-neural computational basis, and can be tested with falsifiable experiments.
 
-**Novelty status:** the ingredients have substantial prior art. Rebirth's proposed combination and exact update procedure require a deeper related-work review before any novelty claim. The next step is implementation and measurement, not claiming a new intelligence paradigm.
+**Novelty status:** the ingredients have substantial prior art, including relational action-model learning and active model revision. MECH-0 is a bounded experimental prototype to measure the value of active query selection within a fixed candidate grammar. Its exploratory and confirmatory results are recorded in [19-mech0-experimental-spec.md](19-mech0-experimental-spec.md) and [20-mech0-pilot-results.md](20-mech0-pilot-results.md). This is research, not approval to implement the full Structural Learning AI. No new intelligence paradigm or novel architecture is claimed.

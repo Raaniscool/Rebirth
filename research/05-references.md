@@ -383,3 +383,54 @@ Why it matters: demonstrates automatic offline design of swarm controllers using
 **[R80]** Bredeche, N., Haasdijk, E., & Prieto, A. (2018). "Embodied Evolution in Collective Robotics: A Review." *Frontiers in Robotics and AI*, 5, Article 12.  
 https://doi.org/10.3389/frobt.2018.00012  
 Why it matters: reviews decentralized, online evolution in robot collectives, including local genome exchange and selection. Provides mechanisms and open questions for adaptation without a central evolutionary controller.
+
+
+## Research session 06 — Architecture Discovery representations, search, and evaluation
+
+**[R81]** Gulwani, S., Polozov, O., & Singh, R. (2017). "Program Synthesis." *Foundations and Trends in Programming Languages*, 4(1–2), 1–119.  
+https://doi.org/10.1561/2500000010  
+Why it matters: surveys enumerative, constraint-based, stochastic, and deduction-based synthesis. Explains the central trade-off between expressive program spaces and efficient search.
+
+**[R82]** Saber, T. & Tao, N. (2025). "Review and Mapping of Search-Based Approaches for Program Synthesis." *Information*, 16(5), 401.  
+https://doi.org/10.3390/info16050401  
+Why it matters: maps 67 search-based program synthesis studies by search method, intent, and representation. Discusses tree, sequence, and rule-based representations, and the growing costs of candidate search and evaluation.
+
+**[R83]** Guham, R., Ao, W., Kelly, S., Boddeti, V., Goodman, E., Banzhaf, W., & Deb, K. (2023). "MOAZ: A Multi-Objective AutoML-Zero Framework." *Proceedings of the Genetic and Evolutionary Computation Conference (GECCO 2023).*  
+https://www.hal.cse.msu.edu/papers/multi-objective-automl-zero/  
+Why it matters: studies algorithm discovery with competing performance and complexity objectives, showing why a single fitness score can hide useful trade-offs. Its experiments focus on linear regression tasks.
+
+**[R84]** Mouret, J.-B. & Clune, J. (2015). "Illuminating Search Spaces by Mapping Elites."  
+https://arxiv.org/abs/1504.04909  
+Why it matters: introduces MAP-Elites, which preserves high-performing solutions across a user-defined feature space rather than returning only one optimum. Relevant to retaining architecturally distinct candidate systems.
+
+**[R85]** Lehman, J. & Stanley, K. O. (2011). "Abandoning Objectives: Evolution through the Search for Novelty Alone." *Evolutionary Computation*, 19(2), 189–223.  
+https://doi.org/10.1162/EVCO_a_00025  
+Why it matters: argues that deceptive objectives can misdirect search and studies novelty-driven exploration on particular tasks. Novelty is a useful exploration mechanism, not a guarantee of task usefulness.
+
+**[R86]** Dwork, C., Feldman, V., Hardt, M., Pitassi, T., Reingold, O., & Roth, A. (2015). "The Reusable Holdout: Preserving Validity in Adaptive Data Analysis." *Science*, 349(6248), 636–638.  
+https://doi.org/10.1126/science.aaa9375  
+Why it matters: explains why repeatedly testing adaptively selected hypotheses on the same holdout can invalidate generalization estimates. Relevant to preventing architecture search from overfitting its validation tasks.
+
+**[R87]** Mankowitz, D. J. et al. (2023). "Faster Sorting Algorithms Discovered Using Deep Reinforcement Learning." *Nature*, 618, 257–263.  
+https://doi.org/10.1038/s41586-023-06004-9  
+Why it matters: demonstrates automatic discovery of correct, efficient low-level algorithms. AlphaDev uses deep reinforcement learning and transformer representations, so it is a comparison reference, not a compliant core for Rebirth's first three AIs.
+
+**[R88]** Romera-Paredes, B. et al. (2024; published online 2023). "Mathematical Discoveries from Program Search with Large Language Models." *Nature*, 625, 468–475.  
+https://doi.org/10.1038/s41586-023-06924-6  
+Why it matters: introduces FunSearch, which couples a pretrained LLM program generator with a systematic evaluator and an evolving program database. The LLM is the creative searcher, so FunSearch is an external comparison and evaluator-pipeline reference, not a permitted non-neural core.
+
+**[R89]** Qin, H., Xiang, Y., Zhang, H., Han, Y., Wang, Y., Tao, X., & Liu, Y. (2026). "A Survey on Quality-Diversity Optimization: Approaches, Applications, and Challenges." *Swarm and Evolutionary Computation*, 100, 102240.  
+https://doi.org/10.1016/j.swevo.2025.102240  
+Why it matters: recent survey of quality-diversity frameworks, including MAP-Elites, novelty search with local competition, archive design, selection, mutation, and evaluation metrics.
+
+**[R90]** Yazdani, D., Omidvar, M. N., Sun, Y., Ibrahimov, M., & Li, X. (2026). "ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search." arXiv:2608.15546.  
+https://arxiv.org/abs/2608.15546  
+Why it matters: recent preprint exploring full-algorithm synthesis and retention of structurally different designs through quality-diversity search. Its generator is an LLM, so it is a current comparison point, not a compliant Rebirth search controller.
+
+**[R91]** "Iterative Program Synthesis with Code Knowledge." *Information Sciences*, 712 (2025), 122156.  
+https://doi.org/10.1016/j.ins.2025.122156  
+Why it matters: studies iterative refinement of a program search space using reusable code knowledge and encapsulation. Relevant to reducing search cost while retaining modularity.
+
+**[R92]** Sobania, D., Schweim, D., & Rothlauf, F. (2023). "A Comprehensive Survey on Program Synthesis With Evolutionary Algorithms." *IEEE Transactions on Evolutionary Computation*, 27(1), 82–97.  
+https://doi.org/10.1109/TEVC.2022.3162324  
+Why it matters: reviews stack-based, grammar-guided, and linear genetic programming approaches. It reports that many evolutionary synthesis methods struggle more on tasks involving subproblems, loops, and recursion than on simpler input-output mappings.

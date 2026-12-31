@@ -6,7 +6,7 @@
 
 Rebirth will not begin full implementation of its four AI systems just because an initial concept sounds promising. The research phase continues until each system has a defensible design, a defined learning process, an evaluation plan, and a clear decision about whether it needs a custom trainer or environment.
 
-The goal is not to research forever or to prove every unknown in advance. The goal is to reduce avoidable design mistakes enough that the first implementation tests a real hypothesis rather than a vague idea.
+The goal is not to research forever or to prove every unknown in advance. The goal is to reduce avoidable design mistakes enough that the first full implementation tests a real hypothesis rather than a vague idea. A small, bounded prototype is allowed earlier when it is explicitly an experiment designed to falsify one claim; it must not be presented as a finished AI or as approval to scale.
 
 **Current research tracks:**
 
@@ -321,7 +321,7 @@ The four AIs do not have to pass this gate simultaneously. Each can be approved 
 
 ## 8. What happens after research
 
-Only after the design challenge and readiness gate should we begin implementation.
+Only after the design challenge and readiness gate should we begin **full architecture implementation**. This does not prohibit limited research prototypes whose scope, baselines, budgets, and failure criteria are documented in advance.
 
 Build the smallest experiment that can falsify the core hypothesis. Do not start with a large polished AI, a dashboard, or a giant trainer. First prove that the proposed learning mechanism works on a narrow task, then expand its environment and capabilities.
 
@@ -406,3 +406,13 @@ The review does not approve any architecture:
 The shared design rule is that complexity must earn its place through controlled results. Use held-out tasks, matched information and compute budgets, ablations, explicit failure criteria, and a locked final evaluation set. Keep the four learning engines independent while allowing shared experiment logging and resource measurement.
 
 **Implementation status:** all four AIs remain unapproved. No 200 MB corpus has been assembled. The next work is to finish competing design specifications and the smallest experiments that can falsify weak candidates, rather than beginning full implementations.
+
+## 14. Research progress update — session 09: MECH-0 experimental validation
+
+The outdated RAE/CTE/TPE roadmap has been replaced with a four-track roadmap in [04-experimental-roadmap.md](04-experimental-roadmap.md). A bounded experiment was permitted under the research-first policy without approving the full Structural Learning AI.
+
+The MECH-0 protocol is documented in [19-mech0-experimental-spec.md](19-mech0-experimental-spec.md), with results and limitations in [20-mech0-pilot-results.md](20-mech0-pilot-results.md). The experiment compares lookup, passive random query selection, and active disagreement-based selection over a fixed 48-hypothesis relational mechanism grammar.
+
+The preregistered 100-seed confirmation used three additional queries per learner. Active recovered the exact hidden rule in 100/100 runs and averaged 1.000 locked-test accuracy; passive recovered it in 19/100 runs and averaged 0.595. This supports active query selection within this specific grammar and simulator only. It does not demonstrate open-ended predicate invention, novel architecture, or general intelligence.
+
+The research also adds relational action-model learning as a close Structural Learning baseline, classifier systems/bucket-brigade as prior work on local credit assignment, and NELL as adjacent prior art for persistent language-derived knowledge acquisition. Full implementation approval gates remain unchanged. The 200 MB Association AI corpus has not been assembled.

@@ -177,4 +177,4 @@ A good result would show that learned abstractions make new tasks easier without
 
 This is the most immediately buildable of the three AIs because program synthesis and library-learning systems provide clear representations, baselines, and small test environments. It is not automatically the most intelligent or the most promising long-term approach.
 
-**Next build decision:** implement SL-0 only after the shared toy-task format and evaluation harness are specified.
+**Research status update:** see [14-structural-learning-deep-dive.md](14-structural-learning-deep-dive.md) for the comparison of trace-based abstraction, active counterexample-guided mechanism induction, and relational predicate invention. ACML is the leading candidate, not an approved implementation. Continue researching its mechanism language and search strategy before building.

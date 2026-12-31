@@ -1,5 +1,7 @@
 # 02 — Mechanism Library
 
+**Historical research resource:** these are early candidate mechanisms and vocabulary, not commitments to the current four AI designs. Treat each mechanism as prior-art material to compare, not a selected Rebirth architecture.
+
 These are candidate mechanisms to investigate, not a finished architecture.
 
 ## A. Rule and procedure structures

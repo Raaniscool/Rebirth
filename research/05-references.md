@@ -1,6 +1,13 @@
 # 05 — References
 
-The bibliography lists sources used across the Rebirth research tracks. Links point to publisher pages, institutional repositories, or open-access copies where available. Entry identifiers are kept stable because existing research notes cite them. Duplicate and updated source records are documented below rather than silently renumbered.\n\n## Bibliography maintenance notes\n\n- R11/R26, R12/R27, R18/R79, R19/R42, R64/R95, R71/R81, and R76/R108 are duplicate or alternate records for the same underlying works. Retain both identifiers for citation stability; use the more complete record where possible.\n- R60 is the earlier/online-first record of the Quality-Diversity survey; R89 records its later final publication details. Treat them as publication-stage records for one work, not independent evidence.\n- R111 was missing from the prior sequence and is added below. R112 was already present.\n- R41's journal is corrected below.
+The bibliography lists sources used across the Rebirth research tracks. Links point to publisher pages, institutional repositories, or open-access copies where available. Entry identifiers are kept stable because existing research notes cite them. Duplicate and updated source records are documented below rather than silently renumbered.
+
+## Bibliography maintenance notes
+
+- R11/R26, R12/R27, R18/R79, R19/R42, R64/R95, R71/R81, and R76/R108 are duplicate or alternate records for the same underlying works. Retain both identifiers for citation stability; use the more complete record where possible.
+- R60 is the earlier/online-first record of the Quality-Diversity survey; R89 records its later final publication details. Treat them as publication-stage records for one work, not independent evidence.
+- R111 was missing from the prior sequence and is added below. R112 was already present.
+- R41's journal is corrected below.
 
 ## Cognitive architectures and symbolic systems
 

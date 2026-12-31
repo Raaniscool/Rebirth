@@ -1,6 +1,6 @@
 # 11 — Association AI: Learning Through Connections
 
-**Status:** Research synthesis and proposed first experiment. This document does not claim the broad idea of semantic association is new, or that the proposed system has demonstrated language understanding.
+**Status:** Historical research synthesis. Document 18 supersedes the earlier hybrid preference: Association AI must first establish a sparse count/PPMI baseline and add graph, context, activation, or generation components only when ablations justify them. This document does not claim semantic association is new or that language understanding has been demonstrated.
 
 ## 1. Research question
 

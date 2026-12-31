@@ -355,3 +355,19 @@ Four candidate families were compared:
 The current leading direction is a graph-based local-interaction reaction substrate, with stigmergic traces treated as an optional memory mechanism. A custom simulator is likely required. Decentralized reproduction and selection remain a later experimental extension.
 
 The central unresolved question is local credit assignment: how components can adapt based on useful consequences without a global controller distributing task rewards. No implementation is approved. The next planned deep-dive track is Architecture Discovery AI.
+
+
+## 11. Research progress update — session 06 complete
+
+Architecture Discovery AI's representation, search, and trainer comparison is documented in [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md).
+
+Three candidate representations were compared:
+- Executable Agent Programs;
+- Typed Component-Graph Architectures;
+- Generative Architecture Grammars.
+
+Search methods compared include bounded enumerative/constraint-guided synthesis, evolutionary search, novelty search, and quality-diversity search. The current leading hypothesis is a typed component-graph representation with bounded non-neural evolutionary mutations and a quality-diversity archive.
+
+The trainer decision is a custom architecture evaluation trainer that measures both outer architecture search and each candidate's inner learning process. Search evaluation must be protected against adaptive holdout overfitting. No implementation is approved.
+
+The next planned deep-dive track is Association AI and the human-authored English corpus strategy.

@@ -50,7 +50,7 @@ This is useful for Rebirth because architecture search can converge too early on
 Novelty is not the same as usefulness. Candidate diversity must be paired with measurable task performance, reliability, and resource cost.
 
 ### Research references
-See [R32] through [R35] in the bibliography.
+See [R32] through [R35] for automated algorithm discovery and meta-learning curiosity. The deeper comparison of program representations, evolutionary search, quality-diversity, adaptive evaluation, and recent full-algorithm synthesis is documented in [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md), with references [R81] through [R92].
 
 ## 3. What Rebirth should make different
 

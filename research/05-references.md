@@ -434,3 +434,68 @@ Why it matters: studies iterative refinement of a program search space using reu
 **[R92]** Sobania, D., Schweim, D., & Rothlauf, F. (2023). "A Comprehensive Survey on Program Synthesis With Evolutionary Algorithms." *IEEE Transactions on Evolutionary Computation*, 27(1), 82–97.  
 https://doi.org/10.1109/TEVC.2022.3162324  
 Why it matters: reviews stack-based, grammar-guided, and linear genetic programming approaches. It reports that many evolutionary synthesis methods struggle more on tasks involving subproblems, loops, and recursion than on simpler input-output mappings.
+
+
+## Research session 07 — Association AI and human-authored text corpus
+
+**[R93]** De Deyne, S., Navarro, D. J., Perfors, A., Brysbaert, M., & Storms, G. (2019). "The 'Small World of Words' English word association norms for over 12,000 cue words." *Behavior Research Methods*, 51, 987–1006.  
+https://doi.org/10.3758/s13428-018-1115-7  
+Dataset release: SWOW-EN18, version 1.0.  
+https://smallworldofwords.org/project/research  
+Why it matters: large human-generated free-association norms for more than 12,000 English cues, with response provenance and preprocessing information. The official released data use CC BY-NC-ND 3.0, so they are a possible non-commercial evaluation resource rather than a reusable commercial corpus.
+
+**[R94]** Liétard, B., Denis, P., & Keller, M. (2024). "To Word Senses and Beyond: Inducing Concepts with Contextualized Language Models." *Proceedings of EMNLP 2024*, 2684–2696.  
+https://aclanthology.org/2024.emnlp-main.156/  
+DOI: https://doi.org/10.18653/v1/2024.emnlp-main.156  
+Why it matters: proposes concept induction with a local lemma-centric view and a global cross-lexicon view. It uses contextualized language models, making it a comparison reference for sense and concept organization rather than a direct non-neural recipe.
+
+**[R95]** Mosolova, A., Candito, M., & Ramisch, C. (2025). "In the LLM Era, Word Sense Induction Remains Unsolved." *Findings of the Association for Computational Linguistics: ACL 2025*, 17161–17178.  
+https://aclanthology.org/2025.findings-acl.882/  
+DOI: https://doi.org/10.18653/v1/2025.findings-acl.882  
+Why it matters: examines methodological issues in word-sense-induction evaluation and reports that the unsupervised methods tested did not outperform a one-cluster-per-lemma baseline on the proposed SemCor-derived setting. Important caution about the difficulty of polysemy and sense induction.
+
+**[R96]** Pilehvar, M. T. & Camacho-Collados, J. (2019). "WiC: The Word-in-Context Dataset for Evaluating Context-Sensitive Meaning Representations." *Proceedings of NAACL-HLT 2019*, 1267–1273.  
+https://aclanthology.org/N19-1128/  
+DOI: https://doi.org/10.18653/v1/N19-1128  
+Why it matters: introduces an expert-annotated benchmark that asks whether the same word has the same meaning in two different contexts. Useful for testing whether AAI incorrectly merges distinct word senses.
+
+**[R97]** Roelofs, A. (1992). "A Spreading-Activation Theory of Lemma Retrieval in Speaking." *Cognition*, 42(1–3), 107–142.  
+https://doi.org/10.1016/0010-0277(92)90041-F  
+Why it matters: models lexical retrieval using labelled links among concept, lemma, and word-form nodes, with activation spreading from an intended concept toward candidate words. A foundational comparison for associative retrieval.
+
+**[R98]** Mikolov, T., Chen, K., Corrado, G., & Dean, J. (2013). "Efficient Estimation of Word Representations in Vector Space." arXiv:1301.3781.  
+https://arxiv.org/abs/1301.3781  
+Why it matters: introduces efficient predictive methods for learning continuous word representations from large text corpora. A useful neural distributional baseline, but dense vectors do not automatically expose typed relationships or source evidence.
+
+**[R99]** Open American National Corpus Project. "Open American National Corpus: Contents and Data."  
+https://anc.org/OANC/index.html  
+https://anc.org/data/oanc/  
+Why it matters: documents the OANC as approximately 15 million words of contemporary American English with written and spoken components. The published contents distinguish written and spoken sources and report roughly 11.4 million words in the written subset. The project describes OANC data as open and unrestricted for use and redistribution.
+
+**[R100]** Open American National Corpus Project. "Contribute Texts: Criteria."  
+https://anc.org/contribute/texts/criteria/  
+Why it matters: documents the OANC's author and source requirements, including post-1989 production, contributor copyright ownership or public-domain status, minimum document length, and a preference for documents primarily consisting of language. These rules make the corpus useful for provenance research, while its American-English focus remains a sampling limitation.
+
+**[R101]** Open American National Corpus Project. "MASC: An Open Language Data Community Resource."  
+https://anc.org/data/masc/  
+Why it matters: describes a balanced 500,000-word subset of contemporary American English drawn from OANC and documents its broad genre coverage and manually validated linguistic annotations. The MASC resource is released under CC BY 3.0 US.
+
+**[R102]** Open American National Corpus Project. "MASC Sentence Corpus."  
+https://anc.org/data/masc/wordnet-framenet-annotations/  
+Why it matters: describes sentence contexts annotated for WordNet senses and FrameNet frames. It includes a focused study of 114 polysemous words with human annotation, making it useful for evaluating sense distinctions.
+
+**[R103]** Open English WordNet Community. "Open English WordNet: Downloads and License."  
+https://en-word.net/downloads  
+Why it matters: provides a maintained English lexical resource derived from Princeton WordNet and released under CC BY 4.0. It is useful as an external lexical reference, not as raw prose training data.
+
+**[R104]** Dupré, G. (2024). "Acquiring a Language vs. Inducing a Grammar." *Cognition*, 247, 105771.  
+https://doi.org/10.1016/j.cognition.2024.105771  
+Why it matters: critically examines the assumption that language acquisition can be reduced to inferring a grammar from linguistic strings. It highlights the role of non-grammatical systems in language use and cautions against overclaiming what text-only grammar induction demonstrates.
+
+**[R105]** OpenStax. "Licensing Information for OpenStax Textbooks."  
+https://help.openstax.org/s/article/Licensing-information-of-OpenStax-textbooks  
+Why it matters: documents the CC BY-NC-SA 4.0 license used by OpenStax textbooks. This is useful for source screening because the non-commercial and share-alike terms may not fit Rebirth's possible future uses.
+
+**[R106]** U.S. National Library of Medicine. "Can I Bulk-Download Full-Text Articles from PubMed Central for My Research?"  
+https://support.nlm.nih.gov/knowledgebase/article/KA-03584/en-us  
+Why it matters: explains that programmatic bulk access is provided for the PubMed Central Open Access Subset, not for all PMC full-text articles, because publisher permissions vary. Article-level licenses must still be checked before corpus inclusion.

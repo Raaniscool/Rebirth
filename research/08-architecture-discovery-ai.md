@@ -1,10 +1,10 @@
 # 08 — Architecture Discovery AI
 
 **Rebirth AI 3**
-**Research status:** exploratory candidate design. Session 06 compares full-agent programs, typed component graphs, and generative architecture grammars, with multiple outer search strategies. No implementation is approved.
+**Research status:** exploratory candidate comparison. Session 06 compares full-agent programs, typed component graphs, and generative architecture grammars, with multiple outer search strategies. Document 18 supersedes the early typed-graph/quality-diversity preference: no representation or search method is selected. No implementation is approved.
 **Core question:** Can an AI discover better computational architectures and learning procedures instead of only learning inside an architecture designed by humans?
 
-**Current leading candidate:** a typed component graph whose stateful modules contain small executable procedures, searched through bounded non-neural mutations with quality-diversity archiving. See [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md) for the detailed comparison and open decisions.
+**Current decision:** no candidate representation or search method selected. Compare executable agent programs, typed component graphs, and generative architecture grammars; begin with simple bounded search before considering evolutionary or quality-diversity methods. See [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md) and [18-cross-architecture-design-challenge.md](18-cross-architecture-design-challenge.md).
 
 A central requirement is that each candidate must include its own learning process. Search must assess the candidate before and after receiving experience, not simply reward a static program that already solves the training tasks.
 

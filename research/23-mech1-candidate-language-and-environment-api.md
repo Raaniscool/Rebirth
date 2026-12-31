@@ -2,7 +2,7 @@
 
 **Research session:** 11  
 **Date:** 2026-12-30  
-**Status:** Formal candidate specification for review. Not implemented, not preregistered, and not approval for the full Structural Learning AI.  
+**Status:** Candidate specification, refined for the concrete MECH-1 benchmark by document 24. Not implemented, not preregistered, and not approval for the full Structural Learning AI.  
 **Build target:** A small, deterministic, CPU-friendly MECH-1 falsification simulator.
 
 ## 1. Session decision
@@ -85,18 +85,17 @@ The system must not receive a ready-made predicate called `connected`, `reachabl
 
 ### 3.4 Rule-language conditions
 
-Keep these as explicit experimental factors rather than silently enabling everything:
+Document 24 refines the first MECH-1 comparison into three implementable conditions:
 
 | Condition | Predicate invention | Recursion | Purpose |
 |---|---:|---:|---|
-| D0 | No | No | Direct-rule control |
-| D1 | Yes | No | Isolate invention without recursion |
-| D2 | No | Yes | Isolate recursive rule learning |
-| D3 | Yes | Yes | Full candidate language |
+| D0 | No | No | Direct-rule control with bounded path unrolling |
+| D1 | Yes | No | Tests whether an invented but non-recursive abstraction helps |
+| D2 | Yes | Yes | Tests an invented recursive abstraction and length generalization |
 
-Use matched search budgets and report the size of each hypothesis space. If a condition cannot express the target, record that limitation rather than quietly expanding it after seeing locked-test results.
+The earlier four-cell factorial table is withdrawn for this specific benchmark: a recursive route concept necessarily needs an auxiliary relation in this task, so a nominal "recursion without invention" arm would not isolate a meaningful capability. Use matched search-node, memory, and runtime budgets. The direct and non-recursive conditions must be allowed enough bounded unrolling to fit the source training graphs; otherwise any loss would merely reflect an artificially weak language. Document 24 defines the exact task context and keeps this fairness check open for the technical spike.
 
-Recursion is available as a declared syntax/search option in D2/D3; it is not a prewritten path rule. The learner must still discover a definition. Because recursion changes the hypothesis space substantially, compare results with and without it.
+Recursion is a declared syntax/search option, not a prewritten path rule. The learner must still discover a definition.
 
 ## 4. Parameterizing a concept across domains
 
@@ -280,11 +279,12 @@ The following decisions are sufficiently specified for a first prototype:
 - matched resource and interaction accounting.
 
 Still unresolved and requiring a short design review:
-1. exact predicate signatures and action sets for all three domain generators;
-2. the bounded candidate-generation procedure for D0–D3;
-3. the concrete mapping-proposal algorithm;
-4. which published baselines can be reproduced fairly versus approximated;
-5. calibration results needed to set confirmatory thresholds and seed count.
+1. the exact generator implementations and their balance/coverage properties;
+2. candidate-space size and practical search-budget calibration;
+3. whether each specialist baseline can be reproduced fairly with the selected environment interface;
+4. calibration results needed to set confirmatory thresholds and seed count.
+
+Document 24 now specifies the v1 domains, candidate-search bounds, and a transparent mapping-proposal procedure.
 
 **Decision:** MECH-1 now has a formal candidate language and API contract. It is ready for a focused implementation-design review, not yet for the confirmatory experiment. A small executable parser/evaluator and environment skeleton may be built as a technical spike, but no result should be treated as evidence until the generator, learner, and evaluation protocol are frozen and tested.
 
@@ -297,6 +297,4 @@ Still unresolved and requiring a short design review:
 
 ## 12. Next research
 
-Session 12 should define the three environment generators at the level of exact object types, primitive predicate signatures, action schemas, hidden transition rules, split generation, and anti-shortcut controls. It should also specify a bounded candidate generator and a feasible mapping-proposal method.
-
-The first build target, if the design review passes, should be a tiny standard-library-only parser/evaluator plus a single-domain smoke test. It should not yet be the full learner or the full three-domain MECH-1 benchmark.
+Session 12 completed the first detailed environment-generator and candidate-search specification in document 24. Session 13 should review the design's assumptions and candidate-space fairness. If no blocking issue appears, the first build target is a tiny standard-library-only schema validator, environment smoke test, and finite rule evaluator. It should not yet be the full learner or the confirmatory three-domain MECH-1 benchmark.

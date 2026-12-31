@@ -1,5 +1,7 @@
 # 03 — Rebirth Opportunities and Novelty Checks
 
+**Historical research note:** this document records early opportunity hypotheses. Novelty claims and architecture choices must follow the later four-track review in documents 14–20 and the current experimental roadmap.
+
 ## Standard for novelty
 
 A new name, a new combination of known modules, or a new software implementation is not automatically a new AI architecture. A strong proposal should identify:

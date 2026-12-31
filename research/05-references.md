@@ -318,7 +318,7 @@ Why it matters: proposes structured documentation of language datasets, includin
 
 **[R66]** Burnard, L. (ed.). (2021). "English Novel Corpus (ELTeC-eng), version 1.0.1." European Literary Text Collection.  
 https://github.com/COST-ELTeC/ELTeC-eng  
-DOI: https://doi.org/10.5281/zenodo.3533868  
+DOI: https://doi.org/10.5281/zenodo.4662490  
 Why it matters: a documented 100-title English novel corpus with public-domain source texts and CC BY 4.0 textual markup. Useful as a curated reference subset, not a representative 200 MB general-English corpus.
 
 **[R67]** Harvard Library. "Harvard Library Public Domain Corpus."  

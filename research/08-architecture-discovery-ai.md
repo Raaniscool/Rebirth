@@ -1,8 +1,12 @@
 # 08 — Architecture Discovery AI
 
 **Rebirth AI 3**
-**Research status:** candidate design informed by automated algorithm discovery, evolutionary search, program synthesis, and quality-diversity methods.
+**Research status:** exploratory candidate design. Session 06 compares full-agent programs, typed component graphs, and generative architecture grammars, with multiple outer search strategies. No implementation is approved.
 **Core question:** Can an AI discover better computational architectures and learning procedures instead of only learning inside an architecture designed by humans?
+
+**Current leading candidate:** a typed component graph whose stateful modules contain small executable procedures, searched through bounded non-neural mutations with quality-diversity archiving. See [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md) for the detailed comparison and open decisions.
+
+A central requirement is that each candidate must include its own learning process. Search must assess the candidate before and after receiving experience, not simply reward a static program that already solves the training tasks.
 
 ## 1. What this AI is
 
@@ -197,4 +201,4 @@ This AI is conceptually the closest to inventing new ways of thinking, but it wi
 
 AutoML-Zero and meta-learning curiosity research show that algorithm discovery through search is possible in constrained settings. They do not prove that general intelligence or a broadly useful non-neural architecture can be automatically discovered.
 
-**Next build decision:** create a tiny architecture-description language and evaluator before implementing evolutionary search.
+**Research status update:** see [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md). Typed component graphs are the leading candidate representation; bounded evolutionary search with a quality-diversity archive is the leading search hypothesis. A custom architecture evaluation trainer is required. No implementation is approved. Further research must specify the graph schema, type system, allowed program primitives, and protections against evaluation leakage.

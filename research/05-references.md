@@ -552,3 +552,22 @@ Why it matters: describes NELL, a system that continuously extracts and accumula
 **[R116]** Zhuo, H. H., & Yang, Q. (2014). "Action-Model Acquisition for Planning via Transfer Learning." *Artificial Intelligence*, 212, 80–103.  
 https://doi.org/10.1016/j.artint.2014.03.004  
 Why it matters: TRAMP transfers action-model information from source domains to a target domain by mapping predicates and actions and using target-domain observations to learn the target model. This is a direct baseline for cross-domain reuse; it also shows that transfer mappings and source-model costs must be counted explicitly.
+
+
+## Research session 10 — MECH-1 baseline methods and domain transfer
+
+**[R117]** Cropper, A., & Morel, R. (2021). "Learning programs by learning from failures." *Machine Learning*, 110, 801–856.  
+https://doi.org/10.1007/s10994-020-05934-z  
+Why it matters: introduces Popper's generate-test-constrain approach to inductive logic programming. It supports recursive program learning and is a strong direct-rule-learning baseline. A Popper baseline should not be described as predicate invention unless that capability is separately enabled.
+
+**[R118]** Cropper, A., & Morel, R. (2021). "Predicate Invention by Learning From Failures." arXiv:2104.14426.  
+https://arxiv.org/abs/2104.14426  
+Why it matters: introduces POPPI, an ILP system that formulates predicate invention as an answer-set programming problem. This is a direct prior-art baseline for automatically inventing reusable helper predicates.
+
+**[R119]** Bowers, M., Olausson, T. X., Wong, C., Grand, G., Tenenbaum, J. B., Ellis, K., & Solar-Lezama, A. (2023). "Top-Down Synthesis for Library Learning." *Proceedings of the ACM on Programming Languages*, 7(POPL), Article 41.  
+https://doi.org/10.1145/3571234  
+Why it matters: presents Stitch, a corpus-guided algorithm that synthesizes reusable function abstractions from programs in a domain-specific language. Relevant as a trace/program-library baseline, with the important restriction that it consumes programs rather than raw environment observations.
+
+**[R120]** Klenk, M., & Forbus, K. (2013). "Exploiting persistent mappings in cross-domain analogical learning of physical domains." *Artificial Intelligence*, 195, 398–417.  
+https://doi.org/10.1016/j.artint.2012.11.002  
+Why it matters: studies persistent cross-domain mappings that are built incrementally and reused to transfer knowledge across physical domains. Relevant to MECH-1's mapping problem and transfer-failure analysis.

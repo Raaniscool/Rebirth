@@ -2,7 +2,7 @@
 
 **Research session:** 12  
 **Date:** 2026-12-30  
-**Status:** Detailed v1 benchmark specification for implementation review. Not preregistered; the confirmatory experiment is not approved yet.  
+**Status:** Initial Session 12 design; superseded for v1 implementation details by Session 13 document 25. Retained as design history. Do not implement conflicting schema, candidate-limit, or readiness details from this file. Not preregistered; the confirmatory experiment is not approved.  
 **Build target:** A deterministic, standard-library-only CPU simulator and a bounded symbolic candidate generator.
 
 ## 1. Session decision

@@ -1,6 +1,6 @@
 # 05 — References
 
-The bibliography lists entry points used in the initial field map. Links point to publisher pages, institutional repositories, or open-access copies where available.
+The bibliography lists sources used across the Rebirth research tracks. Links point to publisher pages, institutional repositories, or open-access copies where available. Entry identifiers are kept stable because existing research notes cite them. Duplicate and updated source records are documented below rather than silently renumbered.\n\n## Bibliography maintenance notes\n\n- R11/R26, R12/R27, R18/R79, R19/R42, R64/R95, R71/R81, and R76/R108 are duplicate or alternate records for the same underlying works. Retain both identifiers for citation stability; use the more complete record where possible.\n- R60 is the earlier/online-first record of the Quality-Diversity survey; R89 records its later final publication details. Treat them as publication-stage records for one work, not independent evidence.\n- R111 was missing from the prior sequence and is added below. R112 was already present.\n- R41's journal is corrected below.
 
 ## Cognitive architectures and symbolic systems
 
@@ -206,7 +206,7 @@ Why it matters: current survey and research agenda for learning state machines t
 https://arxiv.org/abs/2611.09934  
 Why it matters: introduces an interactive causal-discovery benchmark with controlled experiments and resource limits. Its reported results highlight that experiment selection can be a major difficulty. This is a preprint and evaluates LLM agents, not Rebirth-like architectures.
 
-**[R41]** Jones, I., Swan, J., & Giansiracusa, J. (2024). "Algebraic Dynamical Systems in Machine Learning." *Advances in Computational Mathematics*.  
+**[R41]** Jones, I., Swan, J., & Giansiracusa, J. (2024). "Algebraic Dynamical Systems in Machine Learning." *Applied Categorical Structures*, 32(1), Article 4.  
 https://link.springer.com/article/10.1007/s10485-023-09762-9  
 Why it matters: develops a rewriting-based formalism for dynamical computation. Important caution: a rewrite formalism can describe or embed neural architectures too, so graph rewriting alone does not make a design non-neural.
 
@@ -523,3 +523,21 @@ Why it matters: gives theoretical runtime results showing that MAP-Elites can he
 **[R112]** Jurafsky, D. & Martin, J. H. (2026). *Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition with Language Models*, 3rd ed., online manuscript released August 19, 2026, Chapter 3: "N-gram Language Models."  
 https://web.stanford.edu/~jurafsky/slp3/3.pdf  
 Why it matters: provides a current, accessible treatment of n-gram language modeling, including conditional sequence prediction, smoothing, and interpolation. Useful as a transparent language-model baseline for Association AI.
+
+## Research session 09 — MECH-0 and adjacent prior art
+
+**[R111]** Rodrigues, C., Gérard, P., & Rouveirol, C. (2012). "Active Learning of Relational Action Models." In *Inductive Logic Programming: 21st International Conference (ILP 2011)*, Lecture Notes in Computer Science, 7207, 302–316. Springer.  
+https://doi.org/10.1007/978-3-642-31951-8_26  
+Why it matters: describes an incremental relational action-model learner with active exploration designed to produce informative counterexamples and revise action models. This is a close baseline for Structural Learning's active relational mechanism induction, not an unrelated analogy.
+
+**[R113]** Jewett, J., Solow, A., & Saisubramanian, S. (2026). "Learning Action Models with Conditional and Quantified Effects via Uncertainty-Guided Exploration." arXiv:2608.30955.  
+https://arxiv.org/abs/2608.30955  
+Why it matters: a 2026 preprint on learning action models with conditional and quantified effects through uncertainty-guided exploration. Treat it as a preprint and a close adjacent method; independently check its methods and results before treating it as established evidence.
+
+**[R114]** Booker, L. B., Goldberg, D. E., & Holland, J. H. (1989). "Classifier Systems and Genetic Algorithms." *Artificial Intelligence*, 40(1–3), 235–282.  
+https://doi.org/10.1016/0004-3702(89)90050-7  
+Why it matters: foundational treatment of learning classifier systems and the bucket-brigade mechanism for distributing credit among rules. Relevant as a prior baseline for local credit assignment in Self-Organizing AI; it does not by itself solve Rebirth's wider local-organization question.
+
+**[R115]** Carlson, A., Betteridge, J., Kisiel, B., Settles, B., Hruschka, E. R., Jr., & Mitchell, T. M. (2010). "Toward an Architecture for Never-Ending Language Learning." *Proceedings of the Twenty-Fourth AAAI Conference on Artificial Intelligence*, 1306–1313.  
+https://doi.org/10.1609/aaai.v24i1.7519  
+Why it matters: describes NELL, a system that continuously extracts and accumulates structured beliefs from web text using an ontology, seed examples, and iterative learning. It is important adjacent prior art for Association AI's persistent knowledge acquisition, though its goals and architecture differ from Rebirth's proposed contextual association learning and language-structure work.

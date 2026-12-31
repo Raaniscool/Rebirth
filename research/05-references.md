@@ -123,3 +123,61 @@ Why it matters: recent work on structured encoding of episodes and event trackin
 - Note whether the work is neural, non-neural, hybrid, or unrelated to learning.
 - Check related work and citation trails before claiming novelty.
 - Distinguish proposed ideas from demonstrated results.
+
+
+## Focused research for the three Rebirth AIs
+
+**[R24]** Bowers, M., Olausson, T. X., Wong, C., Grand, G., Tenenbaum, J. B., Ellis, K., & Solar-Lezama, A. (2023). "Top-Down Synthesis for Library Learning." *Proceedings of the ACM on Programming Languages*, 7(POPL), Article 41.  
+https://arxiv.org/abs/2211.16605  
+DOI: https://doi.org/10.1145/3571234  
+Why it matters: introduces Stitch, a corpus-guided method for discovering reusable program abstractions. Its reported speed and memory improvements apply to the paper's tested comparison.
+
+**[R25]** Ellis, K., Wong, C., Nye, M., Sable-Meyer, M., Cary, L., Morales, L., Hewitt, L., Solar-Lezama, A., & Tenenbaum, J. B. (2023). "DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning." *Philosophical Transactions of the Royal Society A*, 381, 20220050.  
+https://royalsocietypublishing.org/doi/10.1098/rsta.2022.0050  
+Why it matters: symbolic program abstraction and library growth. The complete system uses a neural search policy, so it is a related-work reference, not a compliant Rebirth implementation.
+
+**[R26]** Dittrich, P., Ziegler, J., & Banzhaf, W. (2001). "Artificial Chemistries—A Review." *Artificial Life*, 7(3), 225–275.  
+https://pubmed.ncbi.nlm.nih.gov/11712956/  
+DOI: https://doi.org/10.1162/106454601753238636  
+Why it matters: foundational review of artificial chemistry and its uses in modeling, information processing, and optimization.
+
+**[R27]** Smolka, V., Drastík, J., Bradík, J., Garzon, M., & Sosík, P. (2020). "Morphogenetic systems: Models and experiments." *BioSystems*, 198, 104270.  
+https://www.sciencedirect.com/science/article/pii/S0303264720301520  
+DOI: https://doi.org/10.1016/j.biosystems.2020.104270  
+Why it matters: computational morphogenesis, self-assembly, homeostasis, self-healing, and Cytos simulation experiments.
+
+**[R28]** Ortega, R., Wulff, E., & Fortuna, M. A. (2023). "Ontology for the Avida digital evolution platform." *Scientific Data*, 10, Article 608.  
+https://www.nature.com/articles/s41597-023-02514-3  
+Why it matters: documents Avida as a platform for evolving self-replicating computer programs under heritable variation and resource competition.
+
+**[R29]** Dolson, E., Vostinar, A., Wiser, M., & Ofria, C. (2019). "The MODES Toolbox: Measurements of Open-Ended Dynamics in Evolving Systems." *Artificial Life*, 25(1), 50–73.  
+https://pubmed.ncbi.nlm.nih.gov/30933626/  
+DOI: https://doi.org/10.1162/artl_a_00280  
+Why it matters: proposes measurements of change, novelty, complexity, and ecological potential in evolving systems. Code and data are available at https://emilydolson.github.io/MODES-toolbox-paper/.
+
+**[R30]** Stepney, S. & Hickinbotham, S. (2024). "On the Open-Endedness of Detecting Open-Endedness." *Artificial Life*, 30(3), 390–416.  
+https://pubmed.ncbi.nlm.nih.gov/36848499/  
+DOI: https://doi.org/10.1162/artl_a_00399  
+Why it matters: discusses why measurement of open-endedness is difficult and why systems may move beyond the assumptions of a fixed metric.
+
+**[R31]** Channon, A. (2024). "A Procedure for Testing for Tokyo Type 1 Open-Ended Evolution." *Artificial Life*, 30(3), 345–355.  
+https://pubmed.ncbi.nlm.nih.gov/38635908/  
+DOI: https://doi.org/10.1162/artl_a_00430  
+Why it matters: offers a structured procedure for evaluating ongoing adaptive novelty and complexity growth.
+
+**[R32]** Real, E., Liang, C., So, D., & Le, Q. (2020). "AutoML-Zero: Evolving Machine Learning Algorithms From Scratch." *Proceedings of the 37th International Conference on Machine Learning*, PMLR 119, 8007–8019.  
+https://proceedings.mlr.press/v119/real20a.html  
+Why it matters: shows evolutionary search over algorithm programs built from basic operations. The paper's evolved results include neural networks, so it is evidence for algorithm discovery, not a ready-made non-neural Rebirth architecture.
+
+**[R33]** Alet, F., Schneider, M. F., Lozano-Perez, T., & Kaelbling, L. P. (2020). "Meta-learning curiosity algorithms." *International Conference on Learning Representations (ICLR 2020).*  
+https://arxiv.org/abs/2003.05325  
+Why it matters: searches code-like curiosity mechanisms and reports new exploration algorithms. Its search language includes neural-network modules, so Rebirth should borrow the meta-search concept but exclude neural building blocks.
+
+**[R34]** Pugh, J. K., Soros, L. B., & Stanley, K. O. (2016). "Quality Diversity: A New Frontier for Evolutionary Computation." *Frontiers in Robotics and AI*, 3, 40.  
+https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2016.00040/full  
+DOI: https://doi.org/10.3389/frobt.2016.00040  
+Why it matters: explains how evolutionary search can preserve diverse high-quality solutions rather than collapsing to a single winner.
+
+**[R35]** "Stitch: A scalable abstraction learning library." Official implementation and reproducibility resources for the POPL 2023 library-learning work.  
+https://github.com/mlb2251/stitch  
+Why it matters: practical non-neural reference implementation that can be inspected and potentially used as an external baseline for Structural Learning AI.

@@ -1,7 +1,7 @@
 # 16 — Architecture Discovery Deep Dive: Searching for Entire Computational Systems
 
 **Research session:** 06  
-**Status:** Candidate architecture and search-method comparison. No implementation is approved.  
+**Status:** Historical candidate comparison. Its early typed-graph preference is superseded by document 18, which requires representation and search-method comparisons before selection. No implementation is approved.  
 **Question:** Can a non-neural discovery process invent complete agent architectures, including their representations, memory, computation, control, and learning procedures, and identify which designs generalize beyond the tasks used to discover them?
 
 ## 1. Executive conclusion

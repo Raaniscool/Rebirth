@@ -1,8 +1,12 @@
 # 07 — Self-Organizing AI
 
 **Rebirth AI 2**
-**Research status:** exploratory design based on artificial chemistry, morphogenetic computation, membrane systems, and digital evolution.
+**Research status:** exploratory design. Session 05 compares reaction networks, cellular automata, stigmergy, and decentralized digital evolution. No implementation is approved.
 **Core question:** Can useful computational structures arise and adapt through local interactions among simple components, without a central controller assembling the whole system?
+
+**Current research direction:** investigate a graph-based local-interaction reaction substrate, with stigmergic traces as an optional memory layer. This is only a leading candidate; see [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md) for the full comparison and open questions.
+
+A critical distinction: self-organization, pattern formation, self-maintenance, adaptation, and learning are not interchangeable. A system can form complex patterns without learning. Rebirth must demonstrate persistent improvement on held-out tasks.
 
 ## 1. What this AI is
 
@@ -121,11 +125,11 @@ Allow structures to:
 
 All growth must be bounded by explicit memory, processing, and population budgets.
 
-## 5. First prototype
+## 5. Early experiment hypothesis (not approved)
 
-**Prototype name:** SO-0
+**Candidate experiment name:** SO-0
 
-**Environment:** a small graph-based reaction world rather than a large biological simulation.
+**Candidate environment:** a small graph-based reaction world rather than a large biological simulation. This is the current lead substrate, not a final decision; cellular and stigmergic alternatives must be compared first.
 
 **Task:** transform input symbol sequences into outputs using a small set of local operations. The system starts with a minimal population of components and a small reaction vocabulary. It is not handed a complete pipeline.
 
@@ -179,6 +183,10 @@ Use open-ended evolution metrics as diagnostics, but do not use increasing compl
 
 ## 9. Current assessment
 
-This is the most experimentally uncertain of the three AIs. Artificial chemistry and morphogenetic computation provide real foundations, but turning self-organized dynamics into task-general learning is a major open engineering problem.
+This remains the most experimentally uncertain Rebirth track. Artificial chemistry, cellular automata, stigmergy, and embodied evolution provide real foundations, but none automatically solves the central problem: how local interactions produce persistent, task-useful adaptation.
 
-**Next build decision:** make a small, observable reaction simulator first. Do not begin with digital organisms, huge populations, or a complex 2D/3D environment.
+The most difficult unresolved issue is local credit assignment. A system may solve a task through a long chain of interactions, but it is not yet clear how components should know which local changes contributed to success without receiving a central global reward.
+
+**Research status:** see [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md). The leading candidate is a graph-based local-interaction reaction substrate with optional stigmergic memory. A custom simulator is likely required. Decentralized evolution remains a later, separate adaptation mechanism.
+
+**Next research decision:** study component and reaction representations, compare local credit-assignment mechanisms, and challenge the graph-based candidate against cellular and stigmergic alternatives. Do not begin implementation until the research-first approval gate is met.

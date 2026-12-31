@@ -1,7 +1,7 @@
 # 15 — Self-Organizing AI Deep Dive: Substrates, Adaptation, and Useful Emergence
 
 **Research session:** 05  
-**Status:** Candidate architecture comparison and trainer study. No implementation is approved by this document.  
+**Status:** Historical candidate comparison. Its early substrate preference is provisional and is superseded by document 18's instruction to compare alternatives. No implementation is approved.  
 **Question:** Can a computational system develop useful, persistent, and adaptable organization through local interactions among its own components, without a central controller directly assembling or updating the whole structure?
 
 ## 1. Executive conclusion
@@ -607,3 +607,18 @@ The proposed architecture should be revised or rejected if:
 **Implementation status:** not approved. The next research work should focus on the local credit-assignment problem, component and reaction representations, and how to compare graph-based, cellular, and stigmergic substrates under equal task and resource budgets.
 
 **The success criterion is not that the system looks alive or grows complicated structures. It is that local interactions produce persistent, inspectable computational organization that improves performance on held-out tasks and adapts when its environment changes.**
+
+## 12. Additional prior art: learning classifier systems and bucket-brigade credit
+
+A major prior-art baseline for local credit assignment is the **learning classifier system**. Classifier systems combine condition-action rules with mechanisms for updating rule strength or usefulness; the bucket-brigade algorithm was developed to pass credit through chains of rules that contribute to a payoff [R114].
+
+This matters because Rebirth's central question—how a component can receive local evidence that its contribution was useful without a central controller distributing the entire reward—has close relatives. The bucket brigade is not automatically the answer: it has its own assumptions about rule chains, payoff flow, credit diffusion, and stability. But it must be included as a serious baseline rather than described as an unaddressed problem.
+
+A focused comparison should include:
+- no adaptation (fixed local interaction rules);
+- random local adaptation;
+- local environmental traces / stigmergic feedback;
+- bucket-brigade or another learning-classifier-system credit mechanism;
+- a centralized global-reward controller as an upper-bound control.
+
+Measure whether each method produces persistent, reusable organization, not just successful behavior on the episodes that generated the credit. Keep the local-organization claim distinct from the established classifier-system learning mechanism. Rebirth's unresolved question is whether such local learning can also reorganize the computational substrate in a way that generalizes across tasks.

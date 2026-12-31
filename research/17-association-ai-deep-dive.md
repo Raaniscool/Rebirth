@@ -462,7 +462,7 @@ The most promising initial mix is:
 
 The OANC contains roughly 15 million words of contemporary American English and is described by its project as open and unrestricted for use and redistribution. Its contents include both written material and spoken transcripts. The written subset contains multiple types of texts, including technical writing, fiction, travel material, letters, nonfiction, and journal text. The written component is the relevant part for the 200 MB project; spoken transcripts must be excluded from the main corpus. See [R99] and [R100].
 
-The OANC project's contribution criteria specify that materials were originally produced in or after 1990, the authors or speakers are native speakers of American English, contributors own the copyright or the material is public domain, documents should have at least 1,000 words, and the content should mainly consist of language rather than tables or formulas. These are unusually useful provenance rules. However, the OANC's American-English and contributor criteria are a specific sampling choice, not a balanced representation of all English varieties. See [R98].
+The OANC project's contribution criteria specify that materials were originally produced in or after 1990, the authors or speakers are native speakers of American English, contributors own the copyright or the material is public domain, documents should have at least 1,000 words, and the content should mainly consist of language rather than tables or formulas. These are unusually useful provenance rules. However, the OANC's American-English and contributor criteria are a specific sampling choice, not a balanced representation of all English varieties. See [R100].
 
 **Historical and literary source — Project Gutenberg**
 
@@ -472,7 +472,7 @@ Important cautions:
 - Gutenberg's current policy acknowledges that older parts of the collection may differ from current policy.
 - Some books were distributed by permission from a copyright holder; the permission may not extend to all downstream users.
 - The individual ebook's license must be checked.
-- For bulk access, follow the official harvest or mirror instructions instead of scraping the human-facing site. See [R56] and [R100].
+- For bulk access, follow the official harvest or mirror instructions instead of scraping the human-facing site. See [R56].
 
 **Curated historical subset — ELTeC English**
 

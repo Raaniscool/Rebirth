@@ -571,3 +571,14 @@ Why it matters: presents Stitch, a corpus-guided algorithm that synthesizes reus
 **[R120]** Klenk, M., & Forbus, K. (2013). "Exploiting persistent mappings in cross-domain analogical learning of physical domains." *Artificial Intelligence*, 195, 398–417.  
 https://doi.org/10.1016/j.artint.2012.11.002  
 Why it matters: studies persistent cross-domain mappings that are built incrementally and reused to transfer knowledge across physical domains. Relevant to MECH-1's mapping problem and transfer-failure analysis.
+
+
+## Research session 12 — MECH-1 environment and candidate-search design
+
+**[R121]** Green, T. J., Huang, S., Loo, B. T., & Zhou, W. (2013; online survey dated 2012). "Datalog and Recursive Query Processing." *Foundations and Trends in Databases*, 5(2), 105–195.  
+https://doi.org/10.1561/1900000017  
+Why it matters: explains the syntax and semantics of Datalog, including finite least-fixed-point evaluation and recursive query processing. This supports the proposed finite, function-free rule evaluator.
+
+**[R122]** Katsman, I., Lou, E., & Gilbert, A. (2026). "Revisiting Graph Learning Benchmarks: When is the Graph Actually Necessary?" *Neural Processing Letters*, 58, Article 24.  
+https://doi.org/10.1007/s11063-026-11833-6  
+Why it matters: demonstrates that some graph benchmarks unintentionally expose structural information through features, allowing feature-only models to perform strongly. Relevant as a warning to audit MECH-1's observations for answer leakage and to test whether relational structure is genuinely required.

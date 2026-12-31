@@ -1,0 +1,10 @@
+MECH-0 on Windows
+
+1. Install Python 3.10 or newer from python.org and make sure the Python Launcher (py) is available.
+2. Extract or clone this folder.
+3. Double-click run_mech0.bat for a quick run, or run_confirmatory.bat to reproduce the 100-seed confirmation.
+4. To run the tests, open Command Prompt in this folder and run:
+
+   py -3 -m unittest -v
+
+No third-party packages are required.

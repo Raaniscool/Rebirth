@@ -35,7 +35,7 @@ The literature makes it clear that the ingredients in MECH-1 are not individuall
 
 Inductive logic programming (ILP) learns relations and logic programs from examples plus background knowledge. Its language and background knowledge are powerful inductive biases: they determine which rules and abstractions are even expressible. The ILP review specifically discusses recursive learning, predicate invention, and the open difficulty of deciding when to invent a predicate, how many arguments it needs, and what types those arguments should have. [R05]
 
-**Popper** uses a generate, test, and constrain loop. Failed candidate programs produce constraints that prune later search. It supports recursive programs, but the experiment must distinguish a Popper configuration without predicate invention from a predicate-invention method. [R117]
+**Popper** uses a generate, test, and constrain loop. Failed candidate programs produce constraints that prune later search. It supports recursive programs, but the published Popper system does **not** itself support predicate invention. The experiment must distinguish a Popper configuration without predicate invention from a genuine predicate-invention method. [R117]
 
 **POPPI** explicitly extends learning-from-failures ILP with predicate invention, using answer-set programming to search for invented predicates. It is a particularly important direct comparison for MECH-1 because it tests whether an automatically invented helper predicate can improve program learning. [R118]
 

@@ -45,7 +45,10 @@ These are independent research tracks with separate learning loops. Shared bench
 | [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md) | Self-Organizing substrates, adaptation mechanisms, and trainer research |
 | [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md) | Architecture Discovery representations, search methods, and trainer research |
 | [17-association-ai-deep-dive.md](17-association-ai-deep-dive.md) | Association AI models, language learning, evaluation, and 200 MB corpus strategy |
-| [18-cross-architecture-design-challenge.md](18-cross-architecture-design-challenge.md) | Critical comparison of all four leading designs, simpler alternatives, failure risks, and next experiments |\n| [19-mech0-experimental-spec.md](19-mech0-experimental-spec.md) | MECH-0 protocol, candidate language, evaluation splits, controls, and preregistered pass criteria |\n| [20-mech0-pilot-results.md](20-mech0-pilot-results.md) | Exploratory and confirmatory MECH-0 results, limitations, and next experiments |\n| [21-cross-domain-concept-reuse.md](21-cross-domain-concept-reuse.md) | Proposed MECH-1 test of predicate invention, cross-domain transfer, and overgeneralization |
+| [18-cross-architecture-design-challenge.md](18-cross-architecture-design-challenge.md) | Critical comparison of all four leading designs, simpler alternatives, failure risks, and next experiments |
+| [19-mech0-experimental-spec.md](19-mech0-experimental-spec.md) | MECH-0 protocol, candidate language, evaluation splits, controls, and preregistered pass criteria |
+| [20-mech0-pilot-results.md](20-mech0-pilot-results.md) | Exploratory and confirmatory MECH-0 results, limitations, and next experiments |
+| [21-cross-domain-concept-reuse.md](21-cross-domain-concept-reuse.md) | Proposed MECH-1 test of predicate invention, cross-domain transfer, and overgeneralization |
 
 ## Current status
 

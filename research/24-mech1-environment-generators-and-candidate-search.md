@@ -246,6 +246,21 @@ The non-recursive condition is expected to struggle with routes longer than the 
 
 The candidate search must not seed a route rule, a transitive-closure template, or a correct mapping. It may enumerate recursive clause forms under the declared grammar.
 
+### 7.5 Fairness for direct-rule and non-recursive controls
+
+A direct-rule learner must not be made artificially incapable by a clause limit that is shorter than the paths it sees during source training. For each source-training configuration, record the longest simple source-to-target path that occurs in the training examples. The no-invention baseline may express paths up to that observed training maximum using direct, non-recursive clauses. The non-recursive invention condition receives the same maximum unrolled path depth.
+
+The recursive condition receives no extra observations or search budget. Its possible advantage is a shorter reusable definition that composes to longer paths, not a larger training set or a larger compute allowance.
+
+All three conditions must share:
+- the same primitive facts and transition examples;
+- the same target labels and evidence schedule;
+- the same maximum environment interactions;
+- matched wall-clock, memory, and candidate-evaluation budgets;
+- a logged count of generated, tested, rejected, and retained programs.
+
+If the direct or non-recursive search cannot enumerate its full declared space within budget, report search truncation separately from representational failure. Do not call that a clean capability failure. Development calibration must verify that D0/D1 can fit the source training evidence on at least the declared training path-depth range before the comparison is frozen.
+
 ## 8. Cross-domain mapping proposal procedure
 
 A source concept is stored independently from the source domain's local predicate identifiers. Its definition is accompanied by an inspectable role graph:
@@ -337,6 +352,25 @@ Minimum:
 - oracle mapping and oracle abstraction as diagnostic upper bounds only.
 
 A hand-built approximation inspired by a published method must be labeled as an approximation, never as the published method itself. All source training, mapping construction, target observations, compute, and storage must be counted. TRAMP is directly relevant because it explicitly transfers source action models through structural mappings and target evidence [R116]. IRALe is relevant because it revises relational action rules when transitions contradict current predictions [R111].
+
+## 11A. Author-side hidden-rule oracle (never sent to the learner)
+
+The following equations define the intended task family for generator implementation and unit tests. They use readable names for clarity; learner-facing schemas use opaque identifiers as described in section 2.3. These equations are the evaluator's private oracle, not candidate rules, training labels, or features supplied to the learner.
+
+Electrical oracle:
+
+```text
+route(X,Y) :- wire_link(X,Y).
+route(X,Y) :- switch_between(S,X,Y), switch_closed(S).
+route(X,Y) :- route(X,Z), route(Z,Y).
+lit(L) :- battery_at(B,X), lamp_at(L,Y), route(X,Y).
+```
+
+Fluid oracle has the same route structure over `pipe_link`, `valve_between`, and `valve_open`, with the distinct target `receiving_water(T)` anchored by `reservoir_at` and `tank_at`.
+
+Access oracle uses `corridor_link`, `gate_between`, and `gate_open` for the route, but its door-opening effect additionally requires `authorized(P,D)`, with endpoints anchored by `person_at` and `door_at`.
+
+Unit tests may use these oracle functions to validate the environment generator. The learner process must not be able to import, inspect, or call them.
 
 ## 12. Readiness decision
 

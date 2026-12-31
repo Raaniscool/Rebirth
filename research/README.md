@@ -45,10 +45,11 @@ These are independent research tracks with separate learning loops. Shared bench
 | [15-self-organizing-deep-dive.md](15-self-organizing-deep-dive.md) | Self-Organizing substrates, adaptation mechanisms, and trainer research |
 | [16-architecture-discovery-deep-dive.md](16-architecture-discovery-deep-dive.md) | Architecture Discovery representations, search methods, and trainer research |
 | [17-association-ai-deep-dive.md](17-association-ai-deep-dive.md) | Association AI models, language learning, evaluation, and 200 MB corpus strategy |
+| [18-cross-architecture-design-challenge.md](18-cross-architecture-design-challenge.md) | Critical comparison of all four leading designs, simpler alternatives, failure risks, and next experiments |
 
 ## Current status
 
-**Research stage:** active. The four architectures are not implementation-ready. Structural Learning has three candidate learning architectures under comparison. Self-Organizing has four candidate substrate/adaptation families under comparison. Architecture Discovery has three candidate representations and several outer search methods under comparison. Association has compared four candidate model families and a hybrid; its corpus source plan is documented but the 200 MB collection has not been assembled. The 200 MB human-authored English corpus has not yet been assembled; its sourcing and acceptance process remains a research task.
+**Research stage:** active. The four architectures are not implementation-ready. The cross-architecture design challenge (document 18) found that all four leading designs remain provisional. Structural Learning must compare active and passive synthesis, mechanism languages, and specialist symbolic baselines. Self-Organizing must compare substrates and local adaptation against fixed, random, and centralized controls. Architecture Discovery must compare program, graph, and grammar representations and justify its search method before defaulting to quality-diversity. Association must begin with sparse distributional baselines and add graph, context, and language modules only when ablations justify them. The 200 MB human-authored English corpus has not yet been assembled; its sourcing and acceptance process remains a research task.
 
 All designs are hypotheses until tested. Research claims should be traceable to sources, and a successful toy experiment should be described only as evidence for that specific capability.
 

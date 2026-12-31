@@ -230,7 +230,7 @@ Why it matters: distinguishes population-based evolutionary optimization from ri
 https://www.cambridge.org/core/journals/natural-language-engineering/article/survey-of-graphs-in-natural-language-processing/FBD7890F0A3C7AD8C3F3C4E3582EA929  
 Why it matters: surveys graph representations in NLP, including nodes for words, senses, phrases, and documents, and edges for co-occurrence, syntax, and similarity. It also discusses scalability challenges.
 
-**[R46]** Borge-Holthoefer, J. & Arenas, A. (2010). "Semantic Networks: Structure and Dynamics." *Entropy*, 12(5), 1264–130ас.  
+**[R46]** Borge-Holthoefer, J. & Arenas, A. (2010). "Semantic Networks: Structure and Dynamics." *Entropy*, 12(5), 1264–1304.  
 https://www.mdpi.com/1099-4300/12/5/1264/  
 Why it matters: studies semantic networks and their structure. Useful for understanding how co-occurrence choices can create either missed associations or spurious links.
 
@@ -262,6 +262,6 @@ Why it matters: relevant to computational measures of semantic association and c
 https://www.mdpi.com/2673-9585/5/4/24  
 Why it matters: a recent example of large-scale typed lexical graph construction. Its use of an LLM makes it a comparison reference, not a direct model for a from-scratch AAI.
 
-**[R54]** Baroni, M. & Lenci, A. (2010). "Distributional Memory: A General Framework for Corpus-Based Semantics." *Computational Linguistics*, 36(4), 673–721.  
+**[R54]** Baroni, M. & Lenci, A. (2010). "Distributional Memory: A General Framework for Corpus-Based Semantics." *Computational Linguistics*.  
 https://aclanthology.org/J10-4006/  
 Why it matters: develops a corpus-based framework for representing words and the relational contexts in which they occur.

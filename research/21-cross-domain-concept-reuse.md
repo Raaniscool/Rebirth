@@ -1,7 +1,7 @@
 # 21 — Cross-Domain Concept Invention and Reuse: MECH-1 Research Design
 
 **Date:** 2026-12-30  
-**Status:** Proposed research design; not yet preregistered and not an implementation approval.  
+**Status:** Initial research design, superseded in design detail by document 22. Not preregistered and not an implementation approval.  
 **Depends on:** MECH-0 documents 19–20.
 
 ## 1. Why MECH-1 is needed

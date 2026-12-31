@@ -1,0 +1,24 @@
+{
+  "active_accuracy": {
+    "mean": 1.0,
+    "stdev": 0.0
+  },
+  "passive_accuracy": {
+    "mean": 0.595,
+    "stdev": 0.1971386222018313
+  },
+  "active_transfer_accuracy": {
+    "mean": 1.0,
+    "stdev": 0.0
+  },
+  "passive_transfer_accuracy": {
+    "mean": 0.5925471312255371,
+    "stdev": 0.20091075122056468
+  },
+  "active_exact_count": 100,
+  "passive_exact_count": 19,
+  "active_minus_passive": 0.405,
+  "seed_start": 1000,
+  "seed_end": 1099,
+  "query_budget": 3
+}
